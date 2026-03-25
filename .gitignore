@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+site/
+pip-wheel-metadata/
+.python-version
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+.env
+.env.*
+*.local
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Session data (user-specific, not committed)
+.ccat/
+*.tmp
+
+# AI / local agent tooling
+.claude/
+.codex/
+.planning/
+codex_tmp/
+CLAUDE.md

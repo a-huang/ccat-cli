@@ -1,0 +1,4214 @@
+[
+  {
+    "id": "num-001",
+    "category": "numerical",
+    "subcategory": "arithmetic",
+    "difficulty": "easy",
+    "prompt": "What is 15% of 80?",
+    "choices": [
+      "10",
+      "12",
+      "15",
+      "18",
+      "20"
+    ],
+    "correct_answer": "B",
+    "explanation": "15% of 80 = 0.15 x 80 = 12.",
+    "estimated_seconds": 12,
+    "tags": [
+      "percentage",
+      "multiplication"
+    ]
+  },
+  {
+    "id": "num-002",
+    "category": "numerical",
+    "subcategory": "arithmetic",
+    "difficulty": "easy",
+    "prompt": "If a shirt costs $24 and is on sale for 25% off, what is the sale price?",
+    "choices": [
+      "$6",
+      "$16",
+      "$18",
+      "$20",
+      "$22"
+    ],
+    "correct_answer": "C",
+    "explanation": "25% of 24 = 6. Sale price = 24 - 6 = $18.",
+    "estimated_seconds": 15,
+    "tags": [
+      "percentage",
+      "discount"
+    ]
+  },
+  {
+    "id": "num-003",
+    "category": "numerical",
+    "subcategory": "arithmetic",
+    "difficulty": "easy",
+    "prompt": "What is 144 divided by 12?",
+    "choices": [
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "correct_answer": "C",
+    "explanation": "144 / 12 = 12.",
+    "estimated_seconds": 10,
+    "tags": [
+      "division",
+      "arithmetic"
+    ]
+  },
+  {
+    "id": "num-004",
+    "category": "numerical",
+    "subcategory": "arithmetic",
+    "difficulty": "easy",
+    "prompt": "A worker earns $15 per hour. How much does she earn working 8 hours?",
+    "choices": [
+      "$100",
+      "$105",
+      "$115",
+      "$120",
+      "$125"
+    ],
+    "correct_answer": "D",
+    "explanation": "15 x 8 = $120.",
+    "estimated_seconds": 12,
+    "tags": [
+      "multiplication",
+      "rates"
+    ]
+  },
+  {
+    "id": "num-005",
+    "category": "numerical",
+    "subcategory": "percentages",
+    "difficulty": "easy",
+    "prompt": "A store marks up an item by 20% over its cost of $50. What is the selling price?",
+    "choices": [
+      "$55",
+      "$58",
+      "$60",
+      "$62",
+      "$65"
+    ],
+    "correct_answer": "C",
+    "explanation": "20% of 50 = 10. Selling price = 50 + 10 = $60.",
+    "estimated_seconds": 14,
+    "tags": [
+      "percentage",
+      "markup"
+    ]
+  },
+  {
+    "id": "num-006",
+    "category": "numerical",
+    "subcategory": "percentages",
+    "difficulty": "easy",
+    "prompt": "What percent of 200 is 50?",
+    "choices": [
+      "10%",
+      "15%",
+      "20%",
+      "25%",
+      "30%"
+    ],
+    "correct_answer": "D",
+    "explanation": "50 / 200 = 0.25 = 25%.",
+    "estimated_seconds": 12,
+    "tags": [
+      "percentage",
+      "ratio"
+    ]
+  },
+  {
+    "id": "num-007",
+    "category": "numerical",
+    "subcategory": "percentages",
+    "difficulty": "easy",
+    "prompt": "A class has 40 students. If 30% are absent today, how many are present?",
+    "choices": [
+      "12",
+      "24",
+      "26",
+      "28",
+      "30"
+    ],
+    "correct_answer": "D",
+    "explanation": "30% of 40 = 12 absent. Present = 40 - 12 = 28.",
+    "estimated_seconds": 15,
+    "tags": [
+      "percentage",
+      "subtraction"
+    ]
+  },
+  {
+    "id": "num-008",
+    "category": "numerical",
+    "subcategory": "ratios",
+    "difficulty": "easy",
+    "prompt": "A recipe calls for 2 cups of flour for every 3 cups of sugar. How many cups of flour are needed for 9 cups of sugar?",
+    "choices": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct_answer": "C",
+    "explanation": "Ratio is 2:3. For 9 cups sugar: (2/3) x 9 = 6 cups flour.",
+    "estimated_seconds": 15,
+    "tags": [
+      "ratio",
+      "proportion"
+    ]
+  },
+  {
+    "id": "num-009",
+    "category": "numerical",
+    "subcategory": "ratios",
+    "difficulty": "easy",
+    "prompt": "Two numbers are in the ratio 3:5. If the larger number is 35, what is the smaller?",
+    "choices": [
+      "15",
+      "18",
+      "20",
+      "21",
+      "25"
+    ],
+    "correct_answer": "D",
+    "explanation": "If larger (5 parts) = 35, then 1 part = 7. Smaller (3 parts) = 21.",
+    "estimated_seconds": 15,
+    "tags": [
+      "ratio",
+      "proportion"
+    ]
+  },
+  {
+    "id": "num-010",
+    "category": "numerical",
+    "subcategory": "arithmetic",
+    "difficulty": "easy",
+    "prompt": "What is the average of 12, 18, and 24?",
+    "choices": [
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "correct_answer": "C",
+    "explanation": "(12 + 18 + 24) / 3 = 54 / 3 = 18.",
+    "estimated_seconds": 12,
+    "tags": [
+      "average",
+      "arithmetic"
+    ]
+  },
+  {
+    "id": "num-011",
+    "category": "numerical",
+    "subcategory": "number_series",
+    "difficulty": "easy",
+    "prompt": "What is the next number in the series? 2, 4, 6, 8, 10, __",
+    "choices": [
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "correct_answer": "B",
+    "explanation": "Each term increases by 2. Next: 10 + 2 = 12.",
+    "estimated_seconds": 10,
+    "tags": [
+      "sequence",
+      "pattern"
+    ]
+  },
+  {
+    "id": "num-012",
+    "category": "numerical",
+    "subcategory": "number_series",
+    "difficulty": "easy",
+    "prompt": "What is the next number in the series? 3, 6, 12, 24, __",
+    "choices": [
+      "36",
+      "42",
+      "48",
+      "54",
+      "60"
+    ],
+    "correct_answer": "C",
+    "explanation": "Each term is multiplied by 2. Next: 24 x 2 = 48.",
+    "estimated_seconds": 12,
+    "tags": [
+      "sequence",
+      "geometric"
+    ]
+  },
+  {
+    "id": "num-013",
+    "category": "numerical",
+    "subcategory": "number_series",
+    "difficulty": "easy",
+    "prompt": "What is the next number? 100, 91, 82, 73, 64, __",
+    "choices": [
+      "55",
+      "57",
+      "58",
+      "59",
+      "60"
+    ],
+    "correct_answer": "A",
+    "explanation": "Each term decreases by 9. Next: 64 - 9 = 55.",
+    "estimated_seconds": 12,
+    "tags": [
+      "sequence",
+      "arithmetic"
+    ]
+  },
+  {
+    "id": "num-014",
+    "category": "numerical",
+    "subcategory": "word_problems",
+    "difficulty": "easy",
+    "prompt": "A train travels at 60 mph. How far does it travel in 2.5 hours?",
+    "choices": [
+      "120 miles",
+      "130 miles",
+      "140 miles",
+      "150 miles",
+      "160 miles"
+    ],
+    "correct_answer": "D",
+    "explanation": "Distance = speed x time = 60 x 2.5 = 150 miles.",
+    "estimated_seconds": 15,
+    "tags": [
+      "distance",
+      "rates"
+    ]
+  },
+  {
+    "id": "num-015",
+    "category": "numerical",
+    "subcategory": "word_problems",
+    "difficulty": "medium",
+    "prompt": "If 5 workers can complete a job in 12 days, how many days would it take 10 workers to complete the same job?",
+    "choices": [
+      "4 days",
+      "5 days",
+      "6 days",
+      "7 days",
+      "8 days"
+    ],
+    "correct_answer": "C",
+    "explanation": "Total work = 5 x 12 = 60 worker-days. With 10 workers: 60 / 10 = 6 days.",
+    "estimated_seconds": 20,
+    "tags": [
+      "rates",
+      "inverse proportion"
+    ]
+  },
+  {
+    "id": "num-016",
+    "category": "numerical",
+    "subcategory": "percentages",
+    "difficulty": "medium",
+    "prompt": "A price increased from $80 to $100. What is the percentage increase?",
+    "choices": [
+      "15%",
+      "20%",
+      "25%",
+      "30%",
+      "35%"
+    ],
+    "correct_answer": "C",
+    "explanation": "Increase = 20. Percentage = 20/80 x 100 = 25%.",
+    "estimated_seconds": 18,
+    "tags": [
+      "percentage",
+      "increase"
+    ]
+  },
+  {
+    "id": "num-017",
+    "category": "numerical",
+    "subcategory": "percentages",
+    "difficulty": "medium",
+    "prompt": "After a 20% discount, an item costs $48. What was the original price?",
+    "choices": [
+      "$56",
+      "$58",
+      "$60",
+      "$62",
+      "$64"
+    ],
+    "correct_answer": "C",
+    "explanation": "Let original = x. 0.80x = 48, so x = 48 / 0.80 = $60.",
+    "estimated_seconds": 20,
+    "tags": [
+      "percentage",
+      "reverse calculation"
+    ]
+  },
+  {
+    "id": "num-018",
+    "category": "numerical",
+    "subcategory": "ratios",
+    "difficulty": "medium",
+    "prompt": "A mixture of red and blue paint is made in the ratio 3:7. If the total mixture is 50 liters, how many liters are red?",
+    "choices": [
+      "10",
+      "12",
+      "15",
+      "18",
+      "20"
+    ],
+    "correct_answer": "C",
+    "explanation": "Red fraction = 3/10. Red = (3/10) x 50 = 15 liters.",
+    "estimated_seconds": 18,
+    "tags": [
+      "ratio",
+      "mixture"
+    ]
+  },
+  {
+    "id": "num-019",
+    "category": "numerical",
+    "subcategory": "word_problems",
+    "difficulty": "medium",
+    "prompt": "A car gets 32 miles per gallon. Gas costs $3.50 per gallon. How much does it cost to drive 160 miles?",
+    "choices": [
+      "$15.50",
+      "$16.00",
+      "$17.00",
+      "$17.50",
+      "$18.00"
+    ],
+    "correct_answer": "D",
+    "explanation": "Gallons needed = 160/32 = 5. Cost = 5 x 3.50 = $17.50.",
+    "estimated_seconds": 22,
+    "tags": [
+      "rates",
+      "word problem"
+    ]
+  },
+  {
+    "id": "num-020",
+    "category": "numerical",
+    "subcategory": "arithmetic",
+    "difficulty": "medium",
+    "prompt": "What is 3/8 expressed as a decimal?",
+    "choices": [
+      "0.25",
+      "0.30",
+      "0.375",
+      "0.40",
+      "0.425"
+    ],
+    "correct_answer": "C",
+    "explanation": "3 / 8 = 0.375.",
+    "estimated_seconds": 15,
+    "tags": [
+      "fractions",
+      "decimals"
+    ]
+  },
+  {
+    "id": "num-021",
+    "category": "numerical",
+    "subcategory": "number_series",
+    "difficulty": "medium",
+    "prompt": "What is the next number? 1, 1, 2, 3, 5, 8, 13, __",
+    "choices": [
+      "17",
+      "19",
+      "20",
+      "21",
+      "23"
+    ],
+    "correct_answer": "D",
+    "explanation": "Fibonacci sequence: each number is the sum of the two before it. 8 + 13 = 21.",
+    "estimated_seconds": 18,
+    "tags": [
+      "sequence",
+      "Fibonacci"
+    ]
+  },
+  {
+    "id": "num-022",
+    "category": "numerical",
+    "subcategory": "number_series",
+    "difficulty": "medium",
+    "prompt": "What number is missing? 2, 5, 10, 17, __, 37",
+    "choices": [
+      "24",
+      "25",
+      "26",
+      "27",
+      "28"
+    ],
+    "correct_answer": "C",
+    "explanation": "Differences are 3, 5, 7, 9, 11 (odd numbers). 17 + 9 = 26.",
+    "estimated_seconds": 20,
+    "tags": [
+      "sequence",
+      "differences"
+    ]
+  },
+  {
+    "id": "num-023",
+    "category": "numerical",
+    "subcategory": "estimation",
+    "difficulty": "medium",
+    "prompt": "Estimate: 497 x 21 is closest to which value?",
+    "choices": [
+      "8,000",
+      "9,000",
+      "10,000",
+      "11,000",
+      "12,000"
+    ],
+    "correct_answer": "C",
+    "explanation": "500 x 20 = 10,000. The exact value (10,437) is closest to 10,000.",
+    "estimated_seconds": 15,
+    "tags": [
+      "estimation",
+      "multiplication"
+    ]
+  },
+  {
+    "id": "num-024",
+    "category": "numerical",
+    "subcategory": "word_problems",
+    "difficulty": "medium",
+    "prompt": "Sara has $200. She spends 35% on groceries and 20% on utilities. How much does she have left?",
+    "choices": [
+      "$80",
+      "$85",
+      "$90",
+      "$95",
+      "$100"
+    ],
+    "correct_answer": "C",
+    "explanation": "Spent = 55% of 200 = $110. Remaining = 200 - 110 = $90.",
+    "estimated_seconds": 20,
+    "tags": [
+      "percentage",
+      "subtraction"
+    ]
+  },
+  {
+    "id": "num-025",
+    "category": "numerical",
+    "subcategory": "arithmetic",
+    "difficulty": "medium",
+    "prompt": "What is 2/3 of 3/4?",
+    "choices": [
+      "1/6",
+      "1/4",
+      "1/2",
+      "2/4",
+      "3/8"
+    ],
+    "correct_answer": "C",
+    "explanation": "(2/3) x (3/4) = 6/12 = 1/2.",
+    "estimated_seconds": 15,
+    "tags": [
+      "fractions",
+      "multiplication"
+    ]
+  },
+  {
+    "id": "num-026",
+    "category": "numerical",
+    "subcategory": "word_problems",
+    "difficulty": "medium",
+    "prompt": "A pool holds 1,200 gallons. It drains at 40 gallons per hour. How many hours until it is half empty?",
+    "choices": [
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ],
+    "correct_answer": "D",
+    "explanation": "Half of 1200 = 600 gallons. 600 / 40 = 15 hours.",
+    "estimated_seconds": 20,
+    "tags": [
+      "rates",
+      "division"
+    ]
+  },
+  {
+    "id": "num-027",
+    "category": "numerical",
+    "subcategory": "estimation",
+    "difficulty": "medium",
+    "prompt": "A rectangular floor is approximately 18 feet by 23 feet. Which estimate is closest to the floor area?",
+    "choices": [
+      "360 sq ft",
+      "380 sq ft",
+      "400 sq ft",
+      "414 sq ft",
+      "440 sq ft"
+    ],
+    "correct_answer": "D",
+    "explanation": "18 x 23 = 414 square feet exactly.",
+    "estimated_seconds": 18,
+    "tags": [
+      "estimation",
+      "area"
+    ]
+  },
+  {
+    "id": "num-028",
+    "category": "numerical",
+    "subcategory": "ratios",
+    "difficulty": "medium",
+    "prompt": "A company's profit-to-revenue ratio is 1:8. If revenue is $240,000, what is the profit?",
+    "choices": [
+      "$24,000",
+      "$28,000",
+      "$30,000",
+      "$32,000",
+      "$36,000"
+    ],
+    "correct_answer": "C",
+    "explanation": "Profit = (1/8) x 240,000 = $30,000.",
+    "estimated_seconds": 18,
+    "tags": [
+      "ratio",
+      "business math"
+    ]
+  },
+  {
+    "id": "num-029",
+    "category": "numerical",
+    "subcategory": "arithmetic",
+    "difficulty": "hard",
+    "prompt": "A store offers two deals: Deal A is 30% off $120, and Deal B is buy-one-get-one-50%-off on two $70 items. Which deal saves more, and by how much?",
+    "choices": [
+      "Deal A saves $1 more",
+      "Deal A saves $2 more",
+      "Deal B saves $1 more",
+      "Deal B saves $3 more",
+      "Both deals save the same amount"
+    ],
+    "correct_answer": "A",
+    "explanation": "Deal A: 30% of 120 = $36 off. Deal B: 50% of one $70 item = $35 off per pair. Deal A saves $36, Deal B saves $35. Deal A saves $1 more.",
+    "estimated_seconds": 35,
+    "tags": [
+      "percentage",
+      "comparison",
+      "discount"
+    ]
+  },
+  {
+    "id": "num-030",
+    "category": "numerical",
+    "subcategory": "word_problems",
+    "difficulty": "hard",
+    "prompt": "Two pipes fill a tank together in 6 hours. Pipe A alone fills it in 10 hours. How long does Pipe B alone take to fill the tank?",
+    "choices": [
+      "12 hours",
+      "14 hours",
+      "15 hours",
+      "16 hours",
+      "18 hours"
+    ],
+    "correct_answer": "C",
+    "explanation": "Combined rate = 1/6 per hour. Pipe A rate = 1/10. Pipe B rate = 1/6 - 1/10 = 5/30 - 3/30 = 2/30 = 1/15. So B takes 15 hours.",
+    "estimated_seconds": 35,
+    "tags": [
+      "rates",
+      "combined work"
+    ]
+  },
+  {
+    "id": "num-031",
+    "category": "numerical",
+    "subcategory": "percentages",
+    "difficulty": "hard",
+    "prompt": "An investment grows 10% in year 1 and 20% in year 2. What is the total percentage increase over two years?",
+    "choices": [
+      "28%",
+      "30%",
+      "32%",
+      "33%",
+      "35%"
+    ],
+    "correct_answer": "C",
+    "explanation": "After year 1: 1.10x. After year 2: 1.10 x 1.20 = 1.32x. Total increase = 32%.",
+    "estimated_seconds": 28,
+    "tags": [
+      "percentage",
+      "compound growth"
+    ]
+  },
+  {
+    "id": "num-032",
+    "category": "numerical",
+    "subcategory": "number_series",
+    "difficulty": "hard",
+    "prompt": "What is the next number in the series? 3, 7, 13, 21, 31, 43, __",
+    "choices": [
+      "55",
+      "57",
+      "59",
+      "61",
+      "63"
+    ],
+    "correct_answer": "B",
+    "explanation": "Differences are 4, 6, 8, 10, 12. Next difference is 14. 43 + 14 = 57.",
+    "estimated_seconds": 25,
+    "tags": [
+      "sequence",
+      "second differences"
+    ]
+  },
+  {
+    "id": "num-033",
+    "category": "numerical",
+    "subcategory": "word_problems",
+    "difficulty": "hard",
+    "prompt": "A trader buys goods for $800 and sells them for $1,000 after spending $50 on transport. What is the profit percentage on total cost?",
+    "choices": [
+      "15%",
+      "17.6%",
+      "18.2%",
+      "20%",
+      "25%"
+    ],
+    "correct_answer": "B",
+    "explanation": "Total cost = 800 + 50 = $850. Profit = 1000 - 850 = $150. Profit % = 150/850 x 100 = 17.6%.",
+    "estimated_seconds": 30,
+    "tags": [
+      "profit",
+      "percentage"
+    ]
+  },
+  {
+    "id": "num-034",
+    "category": "numerical",
+    "subcategory": "estimation",
+    "difficulty": "hard",
+    "prompt": "A city's population grows at 3% per year. Starting at 500,000, approximately what is the population after 3 years?",
+    "choices": [
+      "540,000",
+      "545,000",
+      "546,000",
+      "550,000",
+      "560,000"
+    ],
+    "correct_answer": "C",
+    "explanation": "Year 1: 500,000 x 1.03 = 515,000. Year 2: 515,000 x 1.03 = 530,450. Year 3: 530,450 x 1.03 = 546,363 approx 546,000.",
+    "estimated_seconds": 35,
+    "tags": [
+      "estimation",
+      "compound growth"
+    ]
+  },
+  {
+    "id": "ver-001",
+    "category": "verbal",
+    "subcategory": "synonyms",
+    "difficulty": "easy",
+    "prompt": "Which word is closest in meaning to HAPPY?",
+    "choices": [
+      "Sad",
+      "Joyful",
+      "Angry",
+      "Tired",
+      "Nervous"
+    ],
+    "correct_answer": "B",
+    "explanation": "Joyful means feeling great happiness, which is a synonym for happy.",
+    "estimated_seconds": 10,
+    "tags": [
+      "synonyms",
+      "emotions"
+    ]
+  },
+  {
+    "id": "ver-002",
+    "category": "verbal",
+    "subcategory": "synonyms",
+    "difficulty": "easy",
+    "prompt": "Which word is closest in meaning to BRAVE?",
+    "choices": [
+      "Cowardly",
+      "Timid",
+      "Courageous",
+      "Weak",
+      "Fearful"
+    ],
+    "correct_answer": "C",
+    "explanation": "Courageous means having the quality of bravery, which is a synonym for brave.",
+    "estimated_seconds": 10,
+    "tags": [
+      "synonyms",
+      "character traits"
+    ]
+  },
+  {
+    "id": "ver-003",
+    "category": "verbal",
+    "subcategory": "antonyms",
+    "difficulty": "easy",
+    "prompt": "Which word is most OPPOSITE in meaning to ANCIENT?",
+    "choices": [
+      "Old",
+      "Historic",
+      "Modern",
+      "Past",
+      "Aged"
+    ],
+    "correct_answer": "C",
+    "explanation": "Modern (current, contemporary) is the opposite of ancient (very old).",
+    "estimated_seconds": 10,
+    "tags": [
+      "antonyms",
+      "time"
+    ]
+  },
+  {
+    "id": "ver-004",
+    "category": "verbal",
+    "subcategory": "antonyms",
+    "difficulty": "easy",
+    "prompt": "Which word is most OPPOSITE in meaning to EXPAND?",
+    "choices": [
+      "Grow",
+      "Widen",
+      "Extend",
+      "Contract",
+      "Increase"
+    ],
+    "correct_answer": "D",
+    "explanation": "Contract (to shrink or reduce) is the opposite of expand (to grow larger).",
+    "estimated_seconds": 10,
+    "tags": [
+      "antonyms",
+      "size"
+    ]
+  },
+  {
+    "id": "ver-005",
+    "category": "verbal",
+    "subcategory": "analogies",
+    "difficulty": "easy",
+    "prompt": "DOCTOR is to HOSPITAL as TEACHER is to:",
+    "choices": [
+      "Library",
+      "Classroom",
+      "School",
+      "Office",
+      "Gym"
+    ],
+    "correct_answer": "C",
+    "explanation": "A doctor works in a hospital; a teacher works in a school.",
+    "estimated_seconds": 12,
+    "tags": [
+      "analogies",
+      "professions"
+    ]
+  },
+  {
+    "id": "ver-006",
+    "category": "verbal",
+    "subcategory": "analogies",
+    "difficulty": "easy",
+    "prompt": "FISH is to SWIM as BIRD is to:",
+    "choices": [
+      "Chirp",
+      "Nest",
+      "Fly",
+      "Sing",
+      "Perch"
+    ],
+    "correct_answer": "C",
+    "explanation": "A fish moves by swimming; a bird moves by flying.",
+    "estimated_seconds": 10,
+    "tags": [
+      "analogies",
+      "animals",
+      "movement"
+    ]
+  },
+  {
+    "id": "ver-007",
+    "category": "verbal",
+    "subcategory": "analogies",
+    "difficulty": "easy",
+    "prompt": "GLOVE is to HAND as SHOE is to:",
+    "choices": [
+      "Sock",
+      "Lace",
+      "Foot",
+      "Leg",
+      "Walk"
+    ],
+    "correct_answer": "C",
+    "explanation": "A glove covers the hand; a shoe covers the foot.",
+    "estimated_seconds": 10,
+    "tags": [
+      "analogies",
+      "clothing"
+    ]
+  },
+  {
+    "id": "ver-008",
+    "category": "verbal",
+    "subcategory": "sentence_completion",
+    "difficulty": "easy",
+    "prompt": "The mountain trail was so __ that even experienced hikers needed to rest frequently.",
+    "choices": [
+      "flat",
+      "smooth",
+      "arduous",
+      "short",
+      "familiar"
+    ],
+    "correct_answer": "C",
+    "explanation": "Arduous (requiring great effort or exertion) fits the context of tiring even experienced hikers.",
+    "estimated_seconds": 12,
+    "tags": [
+      "sentence completion",
+      "difficulty"
+    ]
+  },
+  {
+    "id": "ver-009",
+    "category": "verbal",
+    "subcategory": "sentence_completion",
+    "difficulty": "easy",
+    "prompt": "Despite the heavy rain, the outdoor concert was a __ success.",
+    "choices": [
+      "partial",
+      "resounding",
+      "minor",
+      "narrow",
+      "quiet"
+    ],
+    "correct_answer": "B",
+    "explanation": "Resounding (great, emphatic) success fits the contrast with 'despite heavy rain'.",
+    "estimated_seconds": 12,
+    "tags": [
+      "sentence completion",
+      "contrast"
+    ]
+  },
+  {
+    "id": "ver-010",
+    "category": "verbal",
+    "subcategory": "vocabulary",
+    "difficulty": "easy",
+    "prompt": "Which word best describes something that is TRANSPARENT?",
+    "choices": [
+      "Opaque",
+      "Clear",
+      "Colorful",
+      "Dense",
+      "Rough"
+    ],
+    "correct_answer": "B",
+    "explanation": "Transparent means allowing light to pass through, so clear is the best description.",
+    "estimated_seconds": 10,
+    "tags": [
+      "vocabulary",
+      "description"
+    ]
+  },
+  {
+    "id": "ver-011",
+    "category": "verbal",
+    "subcategory": "vocabulary",
+    "difficulty": "easy",
+    "prompt": "A BENEVOLENT person is one who is:",
+    "choices": [
+      "Cruel",
+      "Kind-hearted",
+      "Greedy",
+      "Suspicious",
+      "Lazy"
+    ],
+    "correct_answer": "B",
+    "explanation": "Benevolent means well-meaning and kind-hearted toward others.",
+    "estimated_seconds": 10,
+    "tags": [
+      "vocabulary",
+      "character"
+    ]
+  },
+  {
+    "id": "ver-012",
+    "category": "verbal",
+    "subcategory": "synonyms",
+    "difficulty": "easy",
+    "prompt": "Which word is closest in meaning to RAPID?",
+    "choices": [
+      "Slow",
+      "Steady",
+      "Swift",
+      "Careful",
+      "Loud"
+    ],
+    "correct_answer": "C",
+    "explanation": "Swift means moving with great speed, which is a synonym for rapid.",
+    "estimated_seconds": 10,
+    "tags": [
+      "synonyms",
+      "speed"
+    ]
+  },
+  {
+    "id": "ver-013",
+    "category": "verbal",
+    "subcategory": "antonyms",
+    "difficulty": "easy",
+    "prompt": "Which word is most OPPOSITE in meaning to GENEROUS?",
+    "choices": [
+      "Giving",
+      "Charitable",
+      "Stingy",
+      "Wealthy",
+      "Helpful"
+    ],
+    "correct_answer": "C",
+    "explanation": "Stingy (unwilling to give or spend) is the opposite of generous.",
+    "estimated_seconds": 10,
+    "tags": [
+      "antonyms",
+      "character"
+    ]
+  },
+  {
+    "id": "ver-014",
+    "category": "verbal",
+    "subcategory": "analogies",
+    "difficulty": "easy",
+    "prompt": "AUTHOR is to BOOK as COMPOSER is to:",
+    "choices": [
+      "Orchestra",
+      "Piano",
+      "Symphony",
+      "Concert",
+      "Audience"
+    ],
+    "correct_answer": "C",
+    "explanation": "An author creates a book; a composer creates a symphony.",
+    "estimated_seconds": 12,
+    "tags": [
+      "analogies",
+      "creation"
+    ]
+  },
+  {
+    "id": "ver-015",
+    "category": "verbal",
+    "subcategory": "analogies",
+    "difficulty": "medium",
+    "prompt": "FRUGAL is to SPEND as RECLUSIVE is to:",
+    "choices": [
+      "Hide",
+      "Socialize",
+      "Rest",
+      "Work",
+      "Travel"
+    ],
+    "correct_answer": "B",
+    "explanation": "A frugal person avoids spending; a reclusive person avoids socializing.",
+    "estimated_seconds": 18,
+    "tags": [
+      "analogies",
+      "behavior"
+    ]
+  },
+  {
+    "id": "ver-016",
+    "category": "verbal",
+    "subcategory": "analogies",
+    "difficulty": "medium",
+    "prompt": "MITIGATE is to WORSEN as CLARIFY is to:",
+    "choices": [
+      "Explain",
+      "Define",
+      "Confuse",
+      "Discuss",
+      "Illustrate"
+    ],
+    "correct_answer": "C",
+    "explanation": "Mitigate is the opposite of worsen; clarify is the opposite of confuse.",
+    "estimated_seconds": 18,
+    "tags": [
+      "analogies",
+      "antonym-pairs"
+    ]
+  },
+  {
+    "id": "ver-017",
+    "category": "verbal",
+    "subcategory": "synonyms",
+    "difficulty": "medium",
+    "prompt": "Which word is closest in meaning to UBIQUITOUS?",
+    "choices": [
+      "Rare",
+      "Unique",
+      "Widespread",
+      "Hidden",
+      "Complex"
+    ],
+    "correct_answer": "C",
+    "explanation": "Ubiquitous means present, appearing, or found everywhere; widespread is the closest synonym.",
+    "estimated_seconds": 15,
+    "tags": [
+      "synonyms",
+      "vocabulary"
+    ]
+  },
+  {
+    "id": "ver-018",
+    "category": "verbal",
+    "subcategory": "synonyms",
+    "difficulty": "medium",
+    "prompt": "Which word is closest in meaning to VERBOSE?",
+    "choices": [
+      "Quiet",
+      "Concise",
+      "Wordy",
+      "Energetic",
+      "Confident"
+    ],
+    "correct_answer": "C",
+    "explanation": "Verbose means using more words than needed; wordy is a direct synonym.",
+    "estimated_seconds": 14,
+    "tags": [
+      "synonyms",
+      "communication"
+    ]
+  },
+  {
+    "id": "ver-019",
+    "category": "verbal",
+    "subcategory": "antonyms",
+    "difficulty": "medium",
+    "prompt": "Which word is most OPPOSITE in meaning to LETHARGIC?",
+    "choices": [
+      "Tired",
+      "Slow",
+      "Energetic",
+      "Drowsy",
+      "Weak"
+    ],
+    "correct_answer": "C",
+    "explanation": "Lethargic means lacking energy or sluggish; energetic is its opposite.",
+    "estimated_seconds": 14,
+    "tags": [
+      "antonyms",
+      "energy"
+    ]
+  },
+  {
+    "id": "ver-020",
+    "category": "verbal",
+    "subcategory": "antonyms",
+    "difficulty": "medium",
+    "prompt": "Which word is most OPPOSITE in meaning to DILIGENT?",
+    "choices": [
+      "Careful",
+      "Focused",
+      "Persistent",
+      "Lazy",
+      "Skilled"
+    ],
+    "correct_answer": "D",
+    "explanation": "Diligent means hardworking and careful; lazy (unwilling to work) is its opposite.",
+    "estimated_seconds": 14,
+    "tags": [
+      "antonyms",
+      "work ethic"
+    ]
+  },
+  {
+    "id": "ver-021",
+    "category": "verbal",
+    "subcategory": "sentence_completion",
+    "difficulty": "medium",
+    "prompt": "The scientist's findings were so __ that they overturned decades of established theory.",
+    "choices": [
+      "mundane",
+      "predictable",
+      "conventional",
+      "groundbreaking",
+      "modest"
+    ],
+    "correct_answer": "D",
+    "explanation": "Groundbreaking (innovative, revolutionary) fits findings that overturn established theory.",
+    "estimated_seconds": 15,
+    "tags": [
+      "sentence completion",
+      "science"
+    ]
+  },
+  {
+    "id": "ver-022",
+    "category": "verbal",
+    "subcategory": "sentence_completion",
+    "difficulty": "medium",
+    "prompt": "The politician's speech was filled with __ promises that offered nothing concrete.",
+    "choices": [
+      "sincere",
+      "detailed",
+      "nebulous",
+      "urgent",
+      "popular"
+    ],
+    "correct_answer": "C",
+    "explanation": "Nebulous (unclear, vague, lacking definite form) describes promises that offer nothing concrete.",
+    "estimated_seconds": 17,
+    "tags": [
+      "sentence completion",
+      "politics"
+    ]
+  },
+  {
+    "id": "ver-023",
+    "category": "verbal",
+    "subcategory": "vocabulary",
+    "difficulty": "medium",
+    "prompt": "An EPHEMERAL trend is one that is:",
+    "choices": [
+      "Long-lasting",
+      "Short-lived",
+      "Widely popular",
+      "Expensive",
+      "Influential"
+    ],
+    "correct_answer": "B",
+    "explanation": "Ephemeral means lasting for a very short time; short-lived is the correct interpretation.",
+    "estimated_seconds": 14,
+    "tags": [
+      "vocabulary",
+      "time"
+    ]
+  },
+  {
+    "id": "ver-024",
+    "category": "verbal",
+    "subcategory": "vocabulary",
+    "difficulty": "medium",
+    "prompt": "To EXACERBATE a problem means to:",
+    "choices": [
+      "Solve it",
+      "Understand it",
+      "Make it worse",
+      "Discuss it",
+      "Ignore it"
+    ],
+    "correct_answer": "C",
+    "explanation": "Exacerbate means to make a problem or bad situation worse.",
+    "estimated_seconds": 14,
+    "tags": [
+      "vocabulary",
+      "cause-effect"
+    ]
+  },
+  {
+    "id": "ver-025",
+    "category": "verbal",
+    "subcategory": "analogies",
+    "difficulty": "medium",
+    "prompt": "PARSIMONIOUS is to SPENDING as TACITURN is to:",
+    "choices": [
+      "Thinking",
+      "Working",
+      "Talking",
+      "Eating",
+      "Sleeping"
+    ],
+    "correct_answer": "C",
+    "explanation": "Parsimonious means reluctant to spend; taciturn means reluctant to talk (speak).",
+    "estimated_seconds": 20,
+    "tags": [
+      "analogies",
+      "vocabulary"
+    ]
+  },
+  {
+    "id": "ver-026",
+    "category": "verbal",
+    "subcategory": "analogies",
+    "difficulty": "medium",
+    "prompt": "CARTOGRAPHER is to MAPS as LEXICOGRAPHER is to:",
+    "choices": [
+      "Laws",
+      "Letters",
+      "Dictionaries",
+      "Languages",
+      "Stories"
+    ],
+    "correct_answer": "C",
+    "explanation": "A cartographer makes maps; a lexicographer compiles dictionaries.",
+    "estimated_seconds": 18,
+    "tags": [
+      "analogies",
+      "professions"
+    ]
+  },
+  {
+    "id": "ver-027",
+    "category": "verbal",
+    "subcategory": "sentence_completion",
+    "difficulty": "medium",
+    "prompt": "After the merger, the two companies needed to __ their different management styles to form a cohesive team.",
+    "choices": [
+      "ignore",
+      "exaggerate",
+      "celebrate",
+      "reconcile",
+      "compete"
+    ],
+    "correct_answer": "D",
+    "explanation": "Reconcile (to bring into harmony or agreement) fits the need to align different styles.",
+    "estimated_seconds": 18,
+    "tags": [
+      "sentence completion",
+      "business"
+    ]
+  },
+  {
+    "id": "ver-028",
+    "category": "verbal",
+    "subcategory": "synonyms",
+    "difficulty": "medium",
+    "prompt": "Which word is closest in meaning to CANDID?",
+    "choices": [
+      "Secretive",
+      "Diplomatic",
+      "Forthright",
+      "Polished",
+      "Indirect"
+    ],
+    "correct_answer": "C",
+    "explanation": "Candid means truthful and straightforward; forthright (directly frank) is the closest synonym.",
+    "estimated_seconds": 15,
+    "tags": [
+      "synonyms",
+      "honesty"
+    ]
+  },
+  {
+    "id": "ver-029",
+    "category": "verbal",
+    "subcategory": "vocabulary",
+    "difficulty": "hard",
+    "prompt": "A PERFIDIOUS ally is one who is:",
+    "choices": [
+      "Loyal",
+      "Powerful",
+      "Treacherous",
+      "Supportive",
+      "Resourceful"
+    ],
+    "correct_answer": "C",
+    "explanation": "Perfidious means deceitful and untrustworthy, guilty of betrayal; treacherous is the correct interpretation.",
+    "estimated_seconds": 18,
+    "tags": [
+      "vocabulary",
+      "betrayal"
+    ]
+  },
+  {
+    "id": "ver-030",
+    "category": "verbal",
+    "subcategory": "analogies",
+    "difficulty": "hard",
+    "prompt": "SYCOPHANT is to FLATTER as DEMAGOGUE is to:",
+    "choices": [
+      "Lead wisely",
+      "Manipulate through emotion",
+      "Legislate fairly",
+      "Educate broadly",
+      "Enforce laws"
+    ],
+    "correct_answer": "B",
+    "explanation": "A sycophant uses flattery; a demagogue uses emotional manipulation and appeals to prejudice to gain power.",
+    "estimated_seconds": 25,
+    "tags": [
+      "analogies",
+      "rhetoric"
+    ]
+  },
+  {
+    "id": "ver-031",
+    "category": "verbal",
+    "subcategory": "antonyms",
+    "difficulty": "hard",
+    "prompt": "Which word is most OPPOSITE in meaning to EQUIVOCATE?",
+    "choices": [
+      "Hesitate",
+      "Confuse",
+      "Speak directly",
+      "Exaggerate",
+      "Misinterpret"
+    ],
+    "correct_answer": "C",
+    "explanation": "Equivocate means to use vague or ambiguous language to avoid commitment; speak directly is its opposite.",
+    "estimated_seconds": 22,
+    "tags": [
+      "antonyms",
+      "communication"
+    ]
+  },
+  {
+    "id": "ver-032",
+    "category": "verbal",
+    "subcategory": "sentence_completion",
+    "difficulty": "hard",
+    "prompt": "The critic's __ review was so harsh that it effectively ended the playwright's career.",
+    "choices": [
+      "lukewarm",
+      "balanced",
+      "vitriolic",
+      "brief",
+      "thoughtful"
+    ],
+    "correct_answer": "C",
+    "explanation": "Vitriolic (bitterly harsh or caustic) fits a review severe enough to end a career.",
+    "estimated_seconds": 22,
+    "tags": [
+      "sentence completion",
+      "criticism"
+    ]
+  },
+  {
+    "id": "ver-033",
+    "category": "verbal",
+    "subcategory": "synonyms",
+    "difficulty": "hard",
+    "prompt": "Which word is closest in meaning to PROPITIOUS?",
+    "choices": [
+      "Ominous",
+      "Favorable",
+      "Neutral",
+      "Ambiguous",
+      "Demanding"
+    ],
+    "correct_answer": "B",
+    "explanation": "Propitious means giving or indicating a good chance of success; favorable is the closest synonym.",
+    "estimated_seconds": 20,
+    "tags": [
+      "synonyms",
+      "circumstance"
+    ]
+  },
+  {
+    "id": "ver-034",
+    "category": "verbal",
+    "subcategory": "analogies",
+    "difficulty": "hard",
+    "prompt": "MENDACIOUS is to TRUTH as PUSILLANIMOUS is to:",
+    "choices": [
+      "Honor",
+      "Loyalty",
+      "Courage",
+      "Intelligence",
+      "Wisdom"
+    ],
+    "correct_answer": "C",
+    "explanation": "Mendacious (lying) is the opposite of truth; pusillanimous (cowardly) is the opposite of courage.",
+    "estimated_seconds": 25,
+    "tags": [
+      "analogies",
+      "antonym-pairs"
+    ]
+  },
+  {
+    "id": "spa-001",
+    "category": "spatial",
+    "subcategory": "sequence_completion",
+    "difficulty": "easy",
+    "prompt": "Which shape comes next in this pattern?\n\n  circle, square, triangle, circle, square, __",
+    "choices": [
+      "Circle",
+      "Square",
+      "Triangle",
+      "Diamond",
+      "Pentagon"
+    ],
+    "correct_answer": "C",
+    "explanation": "The pattern repeats: circle, square, triangle. After circle, square, the next is triangle.",
+    "estimated_seconds": 12,
+    "tags": [
+      "pattern",
+      "sequence"
+    ]
+  },
+  {
+    "id": "spa-002",
+    "category": "spatial",
+    "subcategory": "pattern_recognition",
+    "difficulty": "easy",
+    "prompt": "A square piece of paper is folded in half once to form a rectangle. How many layers thick is the folded paper?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "8"
+    ],
+    "correct_answer": "B",
+    "explanation": "Folding a single sheet in half once creates 2 layers.",
+    "estimated_seconds": 12,
+    "tags": [
+      "folding",
+      "layers"
+    ]
+  },
+  {
+    "id": "spa-003",
+    "category": "spatial",
+    "subcategory": "spatial_reasoning",
+    "difficulty": "easy",
+    "prompt": "A cube has 6 faces. If you paint all faces red and then cut the cube into 8 equal smaller cubes, how many of the small cubes have exactly 3 red faces?",
+    "choices": [
+      "0",
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "correct_answer": "D",
+    "explanation": "All 8 small cubes are corner pieces (2x2x2 cut), and each corner cube has exactly 3 painted faces.",
+    "estimated_seconds": 15,
+    "tags": [
+      "spatial reasoning",
+      "cubes"
+    ]
+  },
+  {
+    "id": "spa-004",
+    "category": "spatial",
+    "subcategory": "rotation",
+    "difficulty": "easy",
+    "prompt": "If you rotate the letter 'N' 90 degrees clockwise, which letter does it most resemble?",
+    "choices": [
+      "H",
+      "W",
+      "Z",
+      "S",
+      "U"
+    ],
+    "correct_answer": "C",
+    "explanation": "Rotating N 90 degrees clockwise produces a Z-like shape.",
+    "estimated_seconds": 15,
+    "tags": [
+      "rotation",
+      "letters"
+    ]
+  },
+  {
+    "id": "spa-005",
+    "category": "spatial",
+    "subcategory": "pattern_recognition",
+    "difficulty": "easy",
+    "prompt": "What pattern comes next in the sequence?\n\n  * . * . * .\n  . * . * . *\n  * . * . * .\n  __",
+    "choices": [
+      "* . * . * .",
+      ". * . * . *",
+      "* * * * * *",
+      ". . . . . .",
+      "* . . * . ."
+    ],
+    "correct_answer": "B",
+    "explanation": "The pattern alternates: row 1 is '* . * . * .', row 2 is '. * . * . *'. Row 4 follows row 3 (which matches row 1), so row 4 must be '. * . * . *'.",
+    "estimated_seconds": 12,
+    "tags": [
+      "pattern",
+      "grid"
+    ]
+  },
+  {
+    "id": "spa-006",
+    "category": "spatial",
+    "subcategory": "spatial_reasoning",
+    "difficulty": "easy",
+    "prompt": "You face North. You turn 90 degrees right, then 180 degrees. Which direction are you now facing?",
+    "choices": [
+      "North",
+      "East",
+      "South",
+      "West",
+      "Northeast"
+    ],
+    "correct_answer": "D",
+    "explanation": "Facing North, turn 90 right = East. Turn 180 = West.",
+    "estimated_seconds": 14,
+    "tags": [
+      "directions",
+      "rotation"
+    ]
+  },
+  {
+    "id": "spa-007",
+    "category": "spatial",
+    "subcategory": "pattern_recognition",
+    "difficulty": "easy",
+    "prompt": "A rectangular room has one window on the North wall and one door on the South wall. If you enter the door and walk straight ahead, which wall do you reach first?",
+    "choices": [
+      "North wall",
+      "South wall",
+      "East wall",
+      "West wall",
+      "The ceiling"
+    ],
+    "correct_answer": "A",
+    "explanation": "Entering through the South door and walking straight (north) brings you to the North wall.",
+    "estimated_seconds": 12,
+    "tags": [
+      "spatial reasoning",
+      "navigation"
+    ]
+  },
+  {
+    "id": "spa-008",
+    "category": "spatial",
+    "subcategory": "folding",
+    "difficulty": "easy",
+    "prompt": "A piece of paper is folded in half, then in half again. A hole is punched through all layers. When unfolded, how many holes are there?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "8"
+    ],
+    "correct_answer": "D",
+    "explanation": "Two folds create 4 layers. Punching through all layers creates 4 holes when unfolded.",
+    "estimated_seconds": 15,
+    "tags": [
+      "folding",
+      "holes"
+    ]
+  },
+  {
+    "id": "spa-009",
+    "category": "spatial",
+    "subcategory": "sequence_completion",
+    "difficulty": "easy",
+    "prompt": "Which symbol completes the sequence?\n\n  O  OO  OOO  OOOO  __",
+    "choices": [
+      "OO",
+      "OOOO",
+      "OOOOO",
+      "OOOOOO",
+      "O"
+    ],
+    "correct_answer": "C",
+    "explanation": "Each element adds one more O. After OOOO comes OOOOO.",
+    "estimated_seconds": 10,
+    "tags": [
+      "sequence",
+      "counting"
+    ]
+  },
+  {
+    "id": "spa-010",
+    "category": "spatial",
+    "subcategory": "pattern_recognition",
+    "difficulty": "medium",
+    "prompt": "What replaces the question mark in this pattern?\n\n  1  4  9\n  4  9  16\n  9  16  ?\n",
+    "choices": [
+      "20",
+      "23",
+      "25",
+      "27",
+      "30"
+    ],
+    "correct_answer": "C",
+    "explanation": "Each row contains consecutive perfect squares. Row 3: 9 (3^2), 16 (4^2), 25 (5^2).",
+    "estimated_seconds": 20,
+    "tags": [
+      "pattern",
+      "number grid"
+    ]
+  },
+  {
+    "id": "spa-011",
+    "category": "spatial",
+    "subcategory": "rotation",
+    "difficulty": "medium",
+    "prompt": "A clock shows 3:00. After the minute hand travels 270 degrees clockwise, what time does it show?",
+    "choices": [
+      "3:30",
+      "3:45",
+      "6:00",
+      "6:45",
+      "9:00"
+    ],
+    "correct_answer": "B",
+    "explanation": "The minute hand travels 360 degrees in 60 minutes, so 270 degrees = 45 minutes. 3:00 + 45 min = 3:45.",
+    "estimated_seconds": 20,
+    "tags": [
+      "rotation",
+      "clock",
+      "angles"
+    ]
+  },
+  {
+    "id": "spa-012",
+    "category": "spatial",
+    "subcategory": "spatial_reasoning",
+    "difficulty": "medium",
+    "prompt": "A cube is painted red on top and bottom, blue on the front and back, and green on the left and right. If the cube is cut into 27 equal smaller cubes (3x3x3), how many small cubes have NO paint on them?",
+    "choices": [
+      "0",
+      "1",
+      "3",
+      "6",
+      "8"
+    ],
+    "correct_answer": "B",
+    "explanation": "Only the center cube (at position 2,2,2 in a 3x3x3 grid) is completely interior with no painted faces.",
+    "estimated_seconds": 25,
+    "tags": [
+      "spatial reasoning",
+      "cubes",
+      "counting"
+    ]
+  },
+  {
+    "id": "spa-013",
+    "category": "spatial",
+    "subcategory": "folding",
+    "difficulty": "medium",
+    "prompt": "A square paper is folded diagonally in half (corner to corner) and then folded in half again. A hole is punched near the corner where all folds meet. How many holes appear when the paper is fully unfolded?",
+    "choices": [
+      "1",
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "correct_answer": "C",
+    "explanation": "Two folds create 4 layers. Punching through all layers at the folded corner creates 4 holes.",
+    "estimated_seconds": 22,
+    "tags": [
+      "folding",
+      "holes",
+      "symmetry"
+    ]
+  },
+  {
+    "id": "spa-014",
+    "category": "spatial",
+    "subcategory": "sequence_completion",
+    "difficulty": "medium",
+    "prompt": "Which completes the pattern?\n\n  [X][ ][ ]\n  [ ][X][ ]\n  [ ][ ][X]\n  [X][ ][ ]\n  __ next row should be:",
+    "choices": [
+      "[X][ ][ ]",
+      "[ ][X][ ]",
+      "[ ][ ][X]",
+      "[ ][ ][ ]",
+      "[X][X][X]"
+    ],
+    "correct_answer": "B",
+    "explanation": "X moves diagonally down-right. The sequence repeats after 3 rows. Row 5 = row 2 = X in middle.",
+    "estimated_seconds": 20,
+    "tags": [
+      "pattern",
+      "diagonal movement"
+    ]
+  },
+  {
+    "id": "spa-015",
+    "category": "spatial",
+    "subcategory": "spatial_reasoning",
+    "difficulty": "medium",
+    "prompt": "From your current position, you walk 3 blocks North, 4 blocks East, and 3 blocks South. How far are you from your starting point?",
+    "choices": [
+      "2 blocks",
+      "3 blocks",
+      "4 blocks",
+      "5 blocks",
+      "10 blocks"
+    ],
+    "correct_answer": "C",
+    "explanation": "North and South cancel out (3N - 3S = 0). Net displacement is 4 blocks East.",
+    "estimated_seconds": 20,
+    "tags": [
+      "directions",
+      "displacement"
+    ]
+  },
+  {
+    "id": "spa-016",
+    "category": "spatial",
+    "subcategory": "rotation",
+    "difficulty": "medium",
+    "prompt": "If the letter 'b' is reflected across a vertical axis (like a mirror on the right side), which letter does it become?",
+    "choices": [
+      "p",
+      "d",
+      "q",
+      "b",
+      "g"
+    ],
+    "correct_answer": "B",
+    "explanation": "Reflecting 'b' across a vertical axis (flipping left-right) gives 'd'.",
+    "estimated_seconds": 18,
+    "tags": [
+      "reflection",
+      "letters"
+    ]
+  },
+  {
+    "id": "spa-017",
+    "category": "spatial",
+    "subcategory": "pattern_recognition",
+    "difficulty": "medium",
+    "prompt": "What number replaces the question mark?\n\n  Row 1:  2   4   8\n  Row 2:  3   9  27\n  Row 3:  4  16   ?\n",
+    "choices": [
+      "32",
+      "48",
+      "56",
+      "64",
+      "80"
+    ],
+    "correct_answer": "D",
+    "explanation": "Each row uses powers: row 1 = 2^1, 2^2, 2^3. Row 2 = 3^1, 3^2, 3^3. Row 3 = 4^1, 4^2, 4^3 = 64.",
+    "estimated_seconds": 22,
+    "tags": [
+      "pattern",
+      "exponents"
+    ]
+  },
+  {
+    "id": "spa-018",
+    "category": "spatial",
+    "subcategory": "spatial_reasoning",
+    "difficulty": "hard",
+    "prompt": "A solid cube is cut into 64 equal smaller cubes (4x4x4). The outer surface of the original cube is painted red. How many small cubes have paint on exactly 2 faces?",
+    "choices": [
+      "12",
+      "18",
+      "24",
+      "32",
+      "48"
+    ],
+    "correct_answer": "C",
+    "explanation": "Edge pieces (not corners) have exactly 2 painted faces. In a 4x4x4 cube, each of the 12 edges has 2 non-corner cubes. 12 x 2 = 24.",
+    "estimated_seconds": 40,
+    "tags": [
+      "spatial reasoning",
+      "cubes",
+      "counting"
+    ]
+  },
+  {
+    "id": "spa-019",
+    "category": "spatial",
+    "subcategory": "rotation",
+    "difficulty": "hard",
+    "prompt": "A box has dimensions 2 x 3 x 5 (Length x Width x Height). It is rotated so that the current height becomes the new length and the current length becomes the new width. What are the new dimensions?",
+    "choices": [
+      "2 x 3 x 5",
+      "5 x 3 x 2",
+      "3 x 5 x 2",
+      "5 x 2 x 3",
+      "2 x 5 x 3"
+    ],
+    "correct_answer": "D",
+    "explanation": "Old H=5 becomes new L=5. Old L=2 becomes new W=2. Old W=3 becomes new H=3. New dimensions (L x W x H) = 5 x 2 x 3.",
+    "estimated_seconds": 35,
+    "tags": [
+      "rotation",
+      "3D",
+      "dimensions"
+    ]
+  },
+  {
+    "id": "spa-020",
+    "category": "spatial",
+    "subcategory": "folding",
+    "difficulty": "hard",
+    "prompt": "A rectangular sheet is folded in thirds (folding the left third over, then the right third over the top). A circle is cut from the center of the visible top. How many complete circles are cut when fully unfolded?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "correct_answer": "C",
+    "explanation": "Folding in thirds creates 3 layers. Cutting through all 3 layers creates 3 circles when unfolded.",
+    "estimated_seconds": 35,
+    "tags": [
+      "folding",
+      "layers",
+      "cutting"
+    ]
+  },
+  {
+    "id": "spa-021",
+    "category": "spatial",
+    "subcategory": "sequence_completion",
+    "difficulty": "hard",
+    "prompt": "What is the next item in this visual sequence?\n\n  +  ++  +\n  ++ +  ++\n  +  ++  +\n  __ next row:",
+    "choices": [
+      "++ +  ++",
+      "+  ++  +",
+      "++ ++ ++",
+      "+  +  +",
+      "++  +  +"
+    ],
+    "correct_answer": "A",
+    "explanation": "Rows 1 and 3 match, so the pattern alternates between two rows. The next row matches row 2: '++ +  ++'.",
+    "estimated_seconds": 30,
+    "tags": [
+      "pattern",
+      "visual sequence"
+    ]
+  },
+  {
+    "id": "spa-022",
+    "category": "spatial",
+    "subcategory": "spatial_reasoning",
+    "difficulty": "hard",
+    "prompt": "Standing inside a room, you face the window on the North wall. There is a clock on the wall to your right. If you turn to face the clock, which direction are you facing?",
+    "choices": [
+      "North",
+      "South",
+      "East",
+      "West",
+      "Northwest"
+    ],
+    "correct_answer": "C",
+    "explanation": "Facing North, the wall to your right is the East wall. Turning to face it, you face East.",
+    "estimated_seconds": 18,
+    "tags": [
+      "directions",
+      "orientation"
+    ]
+  },
+  {
+    "id": "log-001",
+    "category": "logic",
+    "subcategory": "syllogism",
+    "difficulty": "easy",
+    "prompt": "All mammals breathe air. All whales are mammals. Therefore:",
+    "choices": [
+      "Some whales breathe air",
+      "All whales breathe air",
+      "Some mammals are whales",
+      "No whales breathe air",
+      "All air-breathers are mammals"
+    ],
+    "correct_answer": "B",
+    "explanation": "Since all mammals breathe air and all whales are mammals, all whales must breathe air.",
+    "estimated_seconds": 12,
+    "tags": [
+      "syllogism",
+      "deduction"
+    ]
+  },
+  {
+    "id": "log-002",
+    "category": "logic",
+    "subcategory": "conditional",
+    "difficulty": "easy",
+    "prompt": "If it rains, the ground gets wet. The ground is wet. Which conclusion is valid?",
+    "choices": [
+      "It rained",
+      "It did not rain",
+      "It might have rained",
+      "The ground is always wet",
+      "Rain causes flooding"
+    ],
+    "correct_answer": "C",
+    "explanation": "The ground being wet does not prove it rained (other causes are possible). We can only say it might have rained.",
+    "estimated_seconds": 15,
+    "tags": [
+      "conditional",
+      "logical fallacy"
+    ]
+  },
+  {
+    "id": "log-003",
+    "category": "logic",
+    "subcategory": "ordering",
+    "difficulty": "easy",
+    "prompt": "Amy is older than Beth. Beth is older than Carol. Who is the oldest?",
+    "choices": [
+      "Amy",
+      "Beth",
+      "Carol",
+      "They are all the same age",
+      "Cannot be determined"
+    ],
+    "correct_answer": "A",
+    "explanation": "Amy > Beth > Carol. Amy is oldest.",
+    "estimated_seconds": 10,
+    "tags": [
+      "ordering",
+      "comparison"
+    ]
+  },
+  {
+    "id": "log-004",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "easy",
+    "prompt": "All red cars are fast. This car is blue. What can you conclude?",
+    "choices": [
+      "This car is fast",
+      "This car is not fast",
+      "This car might be fast",
+      "Blue cars are not fast",
+      "This car is slow"
+    ],
+    "correct_answer": "C",
+    "explanation": "We know red cars are fast, but we have no information about blue cars. The car might or might not be fast.",
+    "estimated_seconds": 14,
+    "tags": [
+      "deduction",
+      "logical reasoning"
+    ]
+  },
+  {
+    "id": "log-005",
+    "category": "logic",
+    "subcategory": "ordering",
+    "difficulty": "medium",
+    "prompt": "Five people sit in a row: Ann, Bob, Cal, Dan, and Eve. Ann is not next to Bob. Bob is at one end. Cal sits directly between Dan and Eve. Ann is next to Dan. Who sits in the middle?",
+    "choices": [
+      "Ann",
+      "Bob",
+      "Cal",
+      "Dan",
+      "Eve"
+    ],
+    "correct_answer": "C",
+    "explanation": "Because Cal sits directly between Dan and Eve, those three must occupy consecutive seats with Cal in the middle. Combining that with Bob at an end and Ann next to Dan but not Bob leaves Cal in seat 3.",
+    "estimated_seconds": 30,
+    "tags": [
+      "ordering",
+      "seating"
+    ]
+  },
+  {
+    "id": "log-006",
+    "category": "logic",
+    "subcategory": "set_logic",
+    "difficulty": "medium",
+    "prompt": "In a class of 30 students, 18 play soccer and 14 play basketball. If 6 students play both sports, how many play neither?",
+    "choices": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "correct_answer": "B",
+    "explanation": "Players of at least one sport = 18 + 14 - 6 = 26. Neither = 30 - 26 = 4.",
+    "estimated_seconds": 20,
+    "tags": [
+      "set logic",
+      "Venn diagram"
+    ]
+  },
+  {
+    "id": "log-007",
+    "category": "logic",
+    "subcategory": "conditional",
+    "difficulty": "medium",
+    "prompt": "Statement: 'If a student studies hard, they pass the exam.' Which statement is logically equivalent?",
+    "choices": [
+      "If a student passes, they studied hard",
+      "If a student does not study hard, they fail",
+      "If a student fails, they did not study hard",
+      "Students who pass always study hard",
+      "Studying hard guarantees nothing"
+    ],
+    "correct_answer": "C",
+    "explanation": "The contrapositive of 'If P then Q' is 'If not Q then not P', which is logically equivalent. If failed (not Q) then did not study (not P).",
+    "estimated_seconds": 25,
+    "tags": [
+      "conditional",
+      "contrapositive"
+    ]
+  },
+  {
+    "id": "log-008",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "medium",
+    "prompt": "Alex says, 'I always lie.' What is the best conclusion?",
+    "choices": [
+      "Alex sometimes tells the truth",
+      "Alex is telling the truth now",
+      "Alex is lying now, so he sometimes tells the truth",
+      "Alex never speaks",
+      "Alex is trustworthy"
+    ],
+    "correct_answer": "C",
+    "explanation": "If the statement were true, Alex would be telling the truth while claiming he always lies, which is impossible. The statement must therefore be false, so Alex cannot always lie and must sometimes tell the truth.",
+    "estimated_seconds": 25,
+    "tags": [
+      "deduction",
+      "paradox",
+      "self-reference"
+    ]
+  },
+  {
+    "id": "log-009",
+    "category": "logic",
+    "subcategory": "ordering",
+    "difficulty": "hard",
+    "prompt": "Six boxes are stacked: A through F. D is at the top. F is directly below D. E is directly below F. A is directly below E. C is directly below A. B is at the bottom. In what position (top to bottom) is C?",
+    "choices": [
+      "2nd",
+      "3rd",
+      "4th",
+      "5th",
+      "6th"
+    ],
+    "correct_answer": "D",
+    "explanation": "Stack from top: D(1), F(2), E(3), A(4), C(5), B(6). C is in the 5th position from the top.",
+    "estimated_seconds": 40,
+    "tags": [
+      "ordering",
+      "stacking",
+      "constraints"
+    ]
+  },
+  {
+    "id": "log-010",
+    "category": "logic",
+    "subcategory": "syllogism",
+    "difficulty": "hard",
+    "prompt": "No politician is honest. Some honest people are teachers. Which conclusion must be true?",
+    "choices": [
+      "Some teachers are politicians",
+      "No teacher is a politician",
+      "Some politicians are teachers",
+      "All teachers are honest",
+      "Some honest people are not politicians"
+    ],
+    "correct_answer": "E",
+    "explanation": "Since some honest people are teachers, those honest people exist. Since no politician is honest, those honest people cannot be politicians. So some honest people are not politicians.",
+    "estimated_seconds": 30,
+    "tags": [
+      "syllogism",
+      "deduction"
+    ]
+  },
+  {
+    "id": "num-035",
+    "category": "numerical",
+    "subcategory": "ratios",
+    "difficulty": "easy",
+    "prompt": "If 5 notebooks cost $15, how much do 8 notebooks cost at the same rate?",
+    "choices": [
+      "$18",
+      "$21",
+      "$24",
+      "$27",
+      "$30"
+    ],
+    "correct_answer": "C",
+    "explanation": "Each notebook costs $3. At that rate, 8 notebooks cost 8 x 3 = $24.",
+    "estimated_seconds": 14,
+    "tags": [
+      "ratio",
+      "unit-rate"
+    ]
+  },
+  {
+    "id": "num-036",
+    "category": "numerical",
+    "subcategory": "estimation",
+    "difficulty": "easy",
+    "prompt": "Which is the best estimate of 198 + 203?",
+    "choices": [
+      "380",
+      "390",
+      "400",
+      "410",
+      "420"
+    ],
+    "correct_answer": "C",
+    "explanation": "198 is about 200 and 203 is about 200, so the best estimate is 400.",
+    "estimated_seconds": 10,
+    "tags": [
+      "estimation",
+      "addition"
+    ]
+  },
+  {
+    "id": "num-037",
+    "category": "numerical",
+    "subcategory": "percentages",
+    "difficulty": "easy",
+    "prompt": "What is 30% of 90?",
+    "choices": [
+      "18",
+      "24",
+      "27",
+      "30",
+      "36"
+    ],
+    "correct_answer": "C",
+    "explanation": "30% means 0.30. Multiply 0.30 x 90 = 27.",
+    "estimated_seconds": 11,
+    "tags": [
+      "percentage",
+      "multiplication"
+    ]
+  },
+  {
+    "id": "num-038",
+    "category": "numerical",
+    "subcategory": "arithmetic",
+    "difficulty": "easy",
+    "prompt": "What is 17 x 6?",
+    "choices": [
+      "92",
+      "98",
+      "102",
+      "106",
+      "112"
+    ],
+    "correct_answer": "C",
+    "explanation": "17 x 6 = 102.",
+    "estimated_seconds": 10,
+    "tags": [
+      "arithmetic",
+      "multiplication"
+    ]
+  },
+  {
+    "id": "num-039",
+    "category": "numerical",
+    "subcategory": "word_problems",
+    "difficulty": "easy",
+    "prompt": "A cyclist travels 45 miles in 1.5 hours. What is the cyclist's average speed?",
+    "choices": [
+      "25 mph",
+      "30 mph",
+      "35 mph",
+      "40 mph",
+      "45 mph"
+    ],
+    "correct_answer": "B",
+    "explanation": "Average speed = distance / time = 45 / 1.5 = 30 mph.",
+    "estimated_seconds": 15,
+    "tags": [
+      "rate",
+      "distance"
+    ]
+  },
+  {
+    "id": "num-040",
+    "category": "numerical",
+    "subcategory": "number_series",
+    "difficulty": "easy",
+    "prompt": "What number comes next: 4, 7, 10, 13, ?",
+    "choices": [
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+    ],
+    "correct_answer": "C",
+    "explanation": "The pattern adds 3 each time: 13 + 3 = 16.",
+    "estimated_seconds": 9,
+    "tags": [
+      "sequence",
+      "addition"
+    ]
+  },
+  {
+    "id": "num-041",
+    "category": "numerical",
+    "subcategory": "ratios",
+    "difficulty": "medium",
+    "prompt": "In a jar, the ratio of red marbles to blue marbles is 3:5. If there are 64 marbles total, how many are red?",
+    "choices": [
+      "20",
+      "24",
+      "28",
+      "32",
+      "40"
+    ],
+    "correct_answer": "B",
+    "explanation": "There are 3 + 5 = 8 equal parts. Each part is 64 / 8 = 8, so red marbles = 3 x 8 = 24.",
+    "estimated_seconds": 18,
+    "tags": [
+      "ratio",
+      "marbles"
+    ]
+  },
+  {
+    "id": "num-042",
+    "category": "numerical",
+    "subcategory": "percentages",
+    "difficulty": "medium",
+    "prompt": "A $150 item is discounted by 20% and then taxed 10% on the discounted price. What is the final price?",
+    "choices": [
+      "$120",
+      "$126",
+      "$132",
+      "$135",
+      "$138"
+    ],
+    "correct_answer": "C",
+    "explanation": "First discount: 150 x 0.80 = 120. Then tax: 120 x 1.10 = $132.",
+    "estimated_seconds": 20,
+    "tags": [
+      "percentage",
+      "discount",
+      "tax"
+    ]
+  },
+  {
+    "id": "num-043",
+    "category": "numerical",
+    "subcategory": "arithmetic",
+    "difficulty": "medium",
+    "prompt": "What is the average of 14, 18, 22, and 26?",
+    "choices": [
+      "18",
+      "19",
+      "20",
+      "21",
+      "22"
+    ],
+    "correct_answer": "C",
+    "explanation": "Add the numbers: 14 + 18 + 22 + 26 = 80. Then divide by 4 to get 20.",
+    "estimated_seconds": 16,
+    "tags": [
+      "average",
+      "arithmetic"
+    ]
+  },
+  {
+    "id": "num-044",
+    "category": "numerical",
+    "subcategory": "word_problems",
+    "difficulty": "medium",
+    "prompt": "A tank is 3/5 full and contains 60 liters. What is the tank's full capacity?",
+    "choices": [
+      "80 liters",
+      "90 liters",
+      "100 liters",
+      "110 liters",
+      "120 liters"
+    ],
+    "correct_answer": "C",
+    "explanation": "If 3/5 of the tank is 60 liters, then 1/5 is 20 liters. The full tank is 5 x 20 = 100 liters.",
+    "estimated_seconds": 18,
+    "tags": [
+      "fractions",
+      "capacity"
+    ]
+  },
+  {
+    "id": "num-045",
+    "category": "numerical",
+    "subcategory": "estimation",
+    "difficulty": "medium",
+    "prompt": "Which value is closest to 49 x 21?",
+    "choices": [
+      "900",
+      "950",
+      "1000",
+      "1050",
+      "1100"
+    ],
+    "correct_answer": "C",
+    "explanation": "49 x 21 = 1029, which is closest to 1000.",
+    "estimated_seconds": 13,
+    "tags": [
+      "estimation",
+      "multiplication"
+    ]
+  },
+  {
+    "id": "num-046",
+    "category": "numerical",
+    "subcategory": "number_series",
+    "difficulty": "medium",
+    "prompt": "What number comes next: 2, 6, 12, 20, 30, ?",
+    "choices": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "correct_answer": "D",
+    "explanation": "The differences are +4, +6, +8, +10, so the next difference is +12. Then 30 + 12 = 42.",
+    "estimated_seconds": 17,
+    "tags": [
+      "sequence",
+      "differences"
+    ]
+  },
+  {
+    "id": "num-047",
+    "category": "numerical",
+    "subcategory": "percentages",
+    "difficulty": "hard",
+    "prompt": "A town's population increased by 10% one year and then by 20% the next year, ending at 13,200. What was the population before the increases?",
+    "choices": [
+      "9,000",
+      "9,500",
+      "10,000",
+      "10,500",
+      "11,000"
+    ],
+    "correct_answer": "C",
+    "explanation": "Let the original population be x. After two increases: x x 1.10 x 1.20 = 13,200, so x = 13,200 / 1.32 = 10,000.",
+    "estimated_seconds": 23,
+    "tags": [
+      "percentage",
+      "growth"
+    ]
+  },
+  {
+    "id": "num-048",
+    "category": "numerical",
+    "subcategory": "word_problems",
+    "difficulty": "hard",
+    "prompt": "A boat travels 30 miles downstream in 2 hours and 30 miles upstream in 3 hours. What is the speed of the current?",
+    "choices": [
+      "2 mph",
+      "2.5 mph",
+      "3 mph",
+      "3.5 mph",
+      "5 mph"
+    ],
+    "correct_answer": "B",
+    "explanation": "Downstream speed is 30 / 2 = 15 mph and upstream speed is 30 / 3 = 10 mph. The current is half the difference: (15 - 10) / 2 = 2.5 mph.",
+    "estimated_seconds": 24,
+    "tags": [
+      "rate",
+      "current"
+    ]
+  },
+  {
+    "id": "num-049",
+    "category": "numerical",
+    "subcategory": "ratios",
+    "difficulty": "hard",
+    "prompt": "In a mixture, the ratio of milk to water is 7:3. If 20 liters of water are added, the ratio becomes 7:5. What was the original amount of mixture?",
+    "choices": [
+      "80 liters",
+      "90 liters",
+      "100 liters",
+      "110 liters",
+      "120 liters"
+    ],
+    "correct_answer": "C",
+    "explanation": "Let the original amounts be 7x and 3x. Then 7x : (3x + 20) = 7 : 5, so 35x = 21x + 140 and x = 10. The original total was 10x = 100 liters.",
+    "estimated_seconds": 25,
+    "tags": [
+      "ratio",
+      "mixture"
+    ]
+  },
+  {
+    "id": "num-050",
+    "category": "numerical",
+    "subcategory": "estimation",
+    "difficulty": "hard",
+    "prompt": "Which value is closest to 398 / 6.2?",
+    "choices": [
+      "60",
+      "62",
+      "64",
+      "66",
+      "68"
+    ],
+    "correct_answer": "C",
+    "explanation": "398 / 6.2 is a little more than 400 / 6.25, which is about 64, so 64 is the closest choice.",
+    "estimated_seconds": 18,
+    "tags": [
+      "estimation",
+      "division"
+    ]
+  },
+  {
+    "id": "ver-035",
+    "category": "verbal",
+    "subcategory": "synonyms",
+    "difficulty": "easy",
+    "prompt": "Which word is closest in meaning to 'brief'?",
+    "choices": [
+      "long",
+      "short",
+      "noisy",
+      "proud",
+      "rough"
+    ],
+    "correct_answer": "B",
+    "explanation": "Brief means short in length or duration.",
+    "estimated_seconds": 9,
+    "tags": [
+      "synonym",
+      "vocabulary"
+    ]
+  },
+  {
+    "id": "ver-036",
+    "category": "verbal",
+    "subcategory": "antonyms",
+    "difficulty": "easy",
+    "prompt": "Which word is opposite in meaning to 'scarce'?",
+    "choices": [
+      "empty",
+      "abundant",
+      "fragile",
+      "hidden",
+      "stale"
+    ],
+    "correct_answer": "B",
+    "explanation": "Scarce means limited or hard to find, so the opposite is abundant.",
+    "estimated_seconds": 10,
+    "tags": [
+      "antonym",
+      "vocabulary"
+    ]
+  },
+  {
+    "id": "ver-037",
+    "category": "verbal",
+    "subcategory": "sentence_completion",
+    "difficulty": "easy",
+    "prompt": "The cave was so ____ that we needed flashlights at noon.",
+    "choices": [
+      "bright",
+      "narrow",
+      "dark",
+      "quiet",
+      "dry"
+    ],
+    "correct_answer": "C",
+    "explanation": "Needing flashlights indicates that the cave was dark.",
+    "estimated_seconds": 11,
+    "tags": [
+      "context",
+      "sentence-completion"
+    ]
+  },
+  {
+    "id": "ver-038",
+    "category": "verbal",
+    "subcategory": "vocabulary",
+    "difficulty": "easy",
+    "prompt": "What does 'frugal' most nearly mean?",
+    "choices": [
+      "wasteful",
+      "careful with money",
+      "easy to anger",
+      "quick to forgive",
+      "full of energy"
+    ],
+    "correct_answer": "B",
+    "explanation": "Frugal describes someone who is careful with money and avoids waste.",
+    "estimated_seconds": 12,
+    "tags": [
+      "definition",
+      "vocabulary"
+    ]
+  },
+  {
+    "id": "ver-039",
+    "category": "verbal",
+    "subcategory": "analogies",
+    "difficulty": "easy",
+    "prompt": "Puppy is to dog as kitten is to ____.",
+    "choices": [
+      "cub",
+      "cat",
+      "lion",
+      "rabbit",
+      "calf"
+    ],
+    "correct_answer": "B",
+    "explanation": "A puppy is a young dog, and a kitten is a young cat.",
+    "estimated_seconds": 10,
+    "tags": [
+      "analogy",
+      "animals"
+    ]
+  },
+  {
+    "id": "ver-040",
+    "category": "verbal",
+    "subcategory": "sentence_completion",
+    "difficulty": "easy",
+    "prompt": "Because the instructions were ____, everyone assembled the shelf correctly.",
+    "choices": [
+      "clear",
+      "lengthy",
+      "faded",
+      "costly",
+      "rare"
+    ],
+    "correct_answer": "A",
+    "explanation": "If everyone assembled the shelf correctly, the instructions were clear.",
+    "estimated_seconds": 10,
+    "tags": [
+      "context",
+      "sentence-completion"
+    ]
+  },
+  {
+    "id": "ver-041",
+    "category": "verbal",
+    "subcategory": "synonyms",
+    "difficulty": "medium",
+    "prompt": "Which word is closest in meaning to 'reluctant'?",
+    "choices": [
+      "eager",
+      "hesitant",
+      "noisy",
+      "brief",
+      "smooth"
+    ],
+    "correct_answer": "B",
+    "explanation": "Reluctant means unwilling or hesitant.",
+    "estimated_seconds": 12,
+    "tags": [
+      "synonym",
+      "vocabulary"
+    ]
+  },
+  {
+    "id": "ver-042",
+    "category": "verbal",
+    "subcategory": "antonyms",
+    "difficulty": "medium",
+    "prompt": "Which word is opposite in meaning to 'expand'?",
+    "choices": [
+      "stretch",
+      "contract",
+      "arrive",
+      "settle",
+      "wander"
+    ],
+    "correct_answer": "B",
+    "explanation": "Expand means grow larger, so the opposite is contract.",
+    "estimated_seconds": 11,
+    "tags": [
+      "antonym",
+      "vocabulary"
+    ]
+  },
+  {
+    "id": "ver-043",
+    "category": "verbal",
+    "subcategory": "sentence_completion",
+    "difficulty": "medium",
+    "prompt": "The speaker's tone was so ____ that even critics felt encouraged.",
+    "choices": [
+      "harsh",
+      "reassuring",
+      "dull",
+      "brief",
+      "sarcastic"
+    ],
+    "correct_answer": "B",
+    "explanation": "A tone that leaves critics feeling encouraged is reassuring.",
+    "estimated_seconds": 13,
+    "tags": [
+      "tone",
+      "sentence-completion"
+    ]
+  },
+  {
+    "id": "ver-044",
+    "category": "verbal",
+    "subcategory": "vocabulary",
+    "difficulty": "medium",
+    "prompt": "What does 'meticulous' most nearly mean?",
+    "choices": [
+      "careless",
+      "very careful and precise",
+      "easily amused",
+      "done in secret",
+      "very fast"
+    ],
+    "correct_answer": "B",
+    "explanation": "Meticulous means showing great attention to detail and precision.",
+    "estimated_seconds": 13,
+    "tags": [
+      "definition",
+      "vocabulary"
+    ]
+  },
+  {
+    "id": "ver-045",
+    "category": "verbal",
+    "subcategory": "analogies",
+    "difficulty": "medium",
+    "prompt": "Thermometer is to temperature as scale is to ____.",
+    "choices": [
+      "music",
+      "speed",
+      "weight",
+      "distance",
+      "color"
+    ],
+    "correct_answer": "C",
+    "explanation": "A thermometer measures temperature, and a scale measures weight.",
+    "estimated_seconds": 12,
+    "tags": [
+      "analogy",
+      "measurement"
+    ]
+  },
+  {
+    "id": "ver-046",
+    "category": "verbal",
+    "subcategory": "sentence_completion",
+    "difficulty": "medium",
+    "prompt": "Although the evidence seemed convincing at first, a closer look made the claim appear ____.",
+    "choices": [
+      "obvious",
+      "dubious",
+      "complete",
+      "generous",
+      "efficient"
+    ],
+    "correct_answer": "B",
+    "explanation": "A claim that falls apart under closer review appears dubious.",
+    "estimated_seconds": 14,
+    "tags": [
+      "context",
+      "sentence-completion"
+    ]
+  },
+  {
+    "id": "ver-047",
+    "category": "verbal",
+    "subcategory": "antonyms",
+    "difficulty": "hard",
+    "prompt": "Which word is opposite in meaning to 'opaque'?",
+    "choices": [
+      "dense",
+      "transparent",
+      "awkward",
+      "formal",
+      "distant"
+    ],
+    "correct_answer": "B",
+    "explanation": "Opaque means not letting light through, so the opposite is transparent.",
+    "estimated_seconds": 12,
+    "tags": [
+      "antonym",
+      "vocabulary"
+    ]
+  },
+  {
+    "id": "ver-048",
+    "category": "verbal",
+    "subcategory": "synonyms",
+    "difficulty": "hard",
+    "prompt": "Which word is closest in meaning to 'lucid'?",
+    "choices": [
+      "clear",
+      "timid",
+      "costly",
+      "fragile",
+      "orderly"
+    ],
+    "correct_answer": "A",
+    "explanation": "Lucid means clear and easy to understand.",
+    "estimated_seconds": 12,
+    "tags": [
+      "synonym",
+      "vocabulary"
+    ]
+  },
+  {
+    "id": "ver-049",
+    "category": "verbal",
+    "subcategory": "vocabulary",
+    "difficulty": "hard",
+    "prompt": "What does 'pragmatic' most nearly mean?",
+    "choices": [
+      "idealistic",
+      "practical and focused on results",
+      "easily offended",
+      "overly decorative",
+      "uncertain"
+    ],
+    "correct_answer": "B",
+    "explanation": "Pragmatic means practical and concerned with what works in real situations.",
+    "estimated_seconds": 14,
+    "tags": [
+      "definition",
+      "vocabulary"
+    ]
+  },
+  {
+    "id": "ver-050",
+    "category": "verbal",
+    "subcategory": "sentence_completion",
+    "difficulty": "hard",
+    "prompt": "The historian avoided a ____ account, instead comparing several primary sources.",
+    "choices": [
+      "dramatic",
+      "one-sided",
+      "lengthy",
+      "ancient",
+      "literal"
+    ],
+    "correct_answer": "B",
+    "explanation": "Comparing several primary sources helps avoid a one-sided account.",
+    "estimated_seconds": 15,
+    "tags": [
+      "context",
+      "sentence-completion"
+    ]
+  },
+  {
+    "id": "spa-023",
+    "category": "spatial",
+    "subcategory": "sequence_completion",
+    "difficulty": "easy",
+    "prompt": "An arrow points up, then right, then down, then left, then up. Which direction comes next?",
+    "choices": [
+      "up",
+      "right",
+      "down",
+      "left",
+      "cannot determine"
+    ],
+    "correct_answer": "B",
+    "explanation": "The arrow is rotating 90 degrees clockwise each step, so after up comes right.",
+    "estimated_seconds": 10,
+    "tags": [
+      "sequence",
+      "direction"
+    ]
+  },
+  {
+    "id": "spa-024",
+    "category": "spatial",
+    "subcategory": "rotation",
+    "difficulty": "easy",
+    "prompt": "An arrow points left. After rotating 180 degrees, which direction does it point?",
+    "choices": [
+      "up",
+      "right",
+      "down",
+      "left",
+      "same direction"
+    ],
+    "correct_answer": "B",
+    "explanation": "A 180-degree rotation reverses the direction, so left becomes right.",
+    "estimated_seconds": 9,
+    "tags": [
+      "rotation",
+      "direction"
+    ]
+  },
+  {
+    "id": "spa-025",
+    "category": "spatial",
+    "subcategory": "spatial_reasoning",
+    "difficulty": "easy",
+    "prompt": "You face north, turn right, turn around, and then turn left. Which direction are you facing?",
+    "choices": [
+      "north",
+      "east",
+      "south",
+      "west",
+      "northeast"
+    ],
+    "correct_answer": "C",
+    "explanation": "Facing north, a right turn gives east. Turning around gives west. A left turn from west gives south.",
+    "estimated_seconds": 14,
+    "tags": [
+      "orientation",
+      "turns"
+    ]
+  },
+  {
+    "id": "spa-026",
+    "category": "spatial",
+    "subcategory": "folding",
+    "difficulty": "easy",
+    "prompt": "A square sheet of paper is folded in half once. One hole is punched through the folded paper. How many holes appear after unfolding?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "correct_answer": "B",
+    "explanation": "One fold creates two layers, so one punch makes 2 matching holes when unfolded.",
+    "estimated_seconds": 10,
+    "tags": [
+      "folding",
+      "hole-punch"
+    ]
+  },
+  {
+    "id": "spa-027",
+    "category": "spatial",
+    "subcategory": "folding",
+    "difficulty": "easy",
+    "prompt": "A square sheet is folded in half vertically and then in half horizontally. One hole is punched away from the folds. How many holes appear after unfolding?",
+    "choices": [
+      "1",
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "correct_answer": "C",
+    "explanation": "Two folds create 4 layers, so one punch away from the folds appears 4 times after unfolding.",
+    "estimated_seconds": 13,
+    "tags": [
+      "folding",
+      "symmetry"
+    ]
+  },
+  {
+    "id": "spa-028",
+    "category": "spatial",
+    "subcategory": "pattern_recognition",
+    "difficulty": "easy",
+    "prompt": "A black dot moves clockwise around the corners of a square: top-left, top-right, bottom-right, bottom-left, ____. Which position comes next?",
+    "choices": [
+      "top-left",
+      "top-right",
+      "bottom-right",
+      "bottom-left",
+      "center"
+    ],
+    "correct_answer": "A",
+    "explanation": "After bottom-left, the clockwise cycle returns to top-left.",
+    "estimated_seconds": 11,
+    "tags": [
+      "pattern",
+      "corners"
+    ]
+  },
+  {
+    "id": "spa-029",
+    "category": "spatial",
+    "subcategory": "rotation",
+    "difficulty": "easy",
+    "prompt": "A pointer starts at 12 o'clock and rotates 90 degrees clockwise. Where does it point?",
+    "choices": [
+      "12 o'clock",
+      "3 o'clock",
+      "6 o'clock",
+      "9 o'clock",
+      "1 o'clock"
+    ],
+    "correct_answer": "B",
+    "explanation": "A 90-degree clockwise turn from 12 o'clock points to 3 o'clock.",
+    "estimated_seconds": 9,
+    "tags": [
+      "rotation",
+      "clock"
+    ]
+  },
+  {
+    "id": "spa-030",
+    "category": "spatial",
+    "subcategory": "spatial_reasoning",
+    "difficulty": "easy",
+    "prompt": "The library is east of the cafe. The park is east of the library. Where is the park relative to the cafe?",
+    "choices": [
+      "west",
+      "north",
+      "east",
+      "south",
+      "same place"
+    ],
+    "correct_answer": "C",
+    "explanation": "If the park is east of the library and the library is east of the cafe, then the park is east of the cafe.",
+    "estimated_seconds": 10,
+    "tags": [
+      "map",
+      "relative-position"
+    ]
+  },
+  {
+    "id": "spa-031",
+    "category": "spatial",
+    "subcategory": "sequence_completion",
+    "difficulty": "easy",
+    "prompt": "A triangle points up, up, right, right, down, down. Which direction comes next?",
+    "choices": [
+      "up",
+      "right",
+      "down",
+      "left",
+      "cannot determine"
+    ],
+    "correct_answer": "D",
+    "explanation": "Each direction repeats twice before changing clockwise, so after two downs come two lefts.",
+    "estimated_seconds": 12,
+    "tags": [
+      "sequence",
+      "rotation"
+    ]
+  },
+  {
+    "id": "spa-032",
+    "category": "spatial",
+    "subcategory": "pattern_recognition",
+    "difficulty": "easy",
+    "prompt": "A shape gains one side each step: triangle, square, pentagon, hexagon, ____. Which shape comes next?",
+    "choices": [
+      "square",
+      "pentagon",
+      "hexagon",
+      "heptagon",
+      "octagon"
+    ],
+    "correct_answer": "D",
+    "explanation": "The number of sides increases by one each step: 3, 4, 5, 6, then 7 sides, which is a heptagon.",
+    "estimated_seconds": 12,
+    "tags": [
+      "pattern",
+      "shapes"
+    ]
+  },
+  {
+    "id": "spa-033",
+    "category": "spatial",
+    "subcategory": "folding",
+    "difficulty": "easy",
+    "prompt": "A paper strip is folded in half once. One notch is cut on the folded edge. After unfolding, how many notches appear?",
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct_answer": "B",
+    "explanation": "One fold makes two layers, so the single cut appears twice after unfolding.",
+    "estimated_seconds": 10,
+    "tags": [
+      "folding",
+      "cutout"
+    ]
+  },
+  {
+    "id": "spa-034",
+    "category": "spatial",
+    "subcategory": "rotation",
+    "difficulty": "medium",
+    "prompt": "You face west and turn 270 degrees clockwise. Which direction are you facing now?",
+    "choices": [
+      "north",
+      "east",
+      "south",
+      "west",
+      "northeast"
+    ],
+    "correct_answer": "C",
+    "explanation": "From west, 90 degrees clockwise is north, 180 is east, and 270 is south.",
+    "estimated_seconds": 13,
+    "tags": [
+      "rotation",
+      "orientation"
+    ]
+  },
+  {
+    "id": "spa-035",
+    "category": "spatial",
+    "subcategory": "spatial_reasoning",
+    "difficulty": "medium",
+    "prompt": "Starting at one point, you move 2 blocks east, 1 block north, and 2 blocks west. Where are you relative to your starting point?",
+    "choices": [
+      "1 block north",
+      "1 block south",
+      "2 blocks east",
+      "2 blocks west",
+      "back at the start"
+    ],
+    "correct_answer": "A",
+    "explanation": "The east and west moves cancel out, leaving you 1 block north of where you started.",
+    "estimated_seconds": 13,
+    "tags": [
+      "path",
+      "relative-position"
+    ]
+  },
+  {
+    "id": "spa-036",
+    "category": "spatial",
+    "subcategory": "pattern_recognition",
+    "difficulty": "medium",
+    "prompt": "A star moves diagonally down-right across a 3x3 grid and wraps around: top-left, center, bottom-right, ____. Which position comes next?",
+    "choices": [
+      "top-middle",
+      "top-left",
+      "center",
+      "bottom-left",
+      "bottom-middle"
+    ],
+    "correct_answer": "B",
+    "explanation": "After bottom-right, another down-right move wraps around to top-left.",
+    "estimated_seconds": 14,
+    "tags": [
+      "pattern",
+      "grid"
+    ]
+  },
+  {
+    "id": "spa-037",
+    "category": "spatial",
+    "subcategory": "sequence_completion",
+    "difficulty": "medium",
+    "prompt": "A line rotates 45 degrees clockwise each step: vertical, rising diagonal, horizontal, falling diagonal, ____. Which comes next?",
+    "choices": [
+      "vertical",
+      "rising diagonal",
+      "horizontal",
+      "falling diagonal",
+      "dot"
+    ],
+    "correct_answer": "A",
+    "explanation": "The pattern rotates 45 degrees clockwise each time, so after falling diagonal it returns to vertical.",
+    "estimated_seconds": 14,
+    "tags": [
+      "sequence",
+      "rotation"
+    ]
+  },
+  {
+    "id": "spa-038",
+    "category": "spatial",
+    "subcategory": "folding",
+    "difficulty": "medium",
+    "prompt": "A square is folded once along a diagonal. One hole is punched through the folded paper away from the fold. How many holes appear after unfolding?",
+    "choices": [
+      "1",
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "correct_answer": "B",
+    "explanation": "A single diagonal fold creates two layers, so one punch away from the fold becomes 2 mirrored holes after unfolding.",
+    "estimated_seconds": 15,
+    "tags": [
+      "folding",
+      "diagonal"
+    ]
+  },
+  {
+    "id": "spa-039",
+    "category": "spatial",
+    "subcategory": "folding",
+    "difficulty": "medium",
+    "prompt": "A rectangle is folded in half twice. Two holes are punched through the folded packet, neither on a fold. How many holes appear after unfolding?",
+    "choices": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "correct_answer": "D",
+    "explanation": "Two folds create 4 layers. Each of the 2 punches appears in all 4 layers, so 2 x 4 = 8 holes.",
+    "estimated_seconds": 16,
+    "tags": [
+      "folding",
+      "counting"
+    ]
+  },
+  {
+    "id": "spa-040",
+    "category": "spatial",
+    "subcategory": "spatial_reasoning",
+    "difficulty": "medium",
+    "prompt": "Town A is west of Town B. Town C is south of Town B. Where is Town C relative to Town A?",
+    "choices": [
+      "northeast",
+      "northwest",
+      "southeast",
+      "southwest",
+      "west"
+    ],
+    "correct_answer": "C",
+    "explanation": "From Town A, move east to Town B and then south to Town C, so Town C is southeast of Town A.",
+    "estimated_seconds": 15,
+    "tags": [
+      "map",
+      "direction"
+    ]
+  },
+  {
+    "id": "spa-041",
+    "category": "spatial",
+    "subcategory": "sequence_completion",
+    "difficulty": "medium",
+    "prompt": "Compass directions repeat in a cycle: north, east, south, west, north, ____. Which direction comes next?",
+    "choices": [
+      "north",
+      "east",
+      "south",
+      "west",
+      "northeast"
+    ],
+    "correct_answer": "B",
+    "explanation": "The directions move clockwise around the compass, so after north comes east.",
+    "estimated_seconds": 10,
+    "tags": [
+      "sequence",
+      "compass"
+    ]
+  },
+  {
+    "id": "spa-042",
+    "category": "spatial",
+    "subcategory": "spatial_reasoning",
+    "difficulty": "medium",
+    "prompt": "You walk 3 blocks north, 4 blocks east, and then 3 blocks south. Where are you relative to the start?",
+    "choices": [
+      "3 blocks north",
+      "4 blocks east",
+      "3 blocks south",
+      "4 blocks west",
+      "back at the start"
+    ],
+    "correct_answer": "B",
+    "explanation": "The north and south movements cancel out, leaving you 4 blocks east of the start.",
+    "estimated_seconds": 12,
+    "tags": [
+      "path",
+      "movement"
+    ]
+  },
+  {
+    "id": "spa-043",
+    "category": "spatial",
+    "subcategory": "folding",
+    "difficulty": "medium",
+    "prompt": "A rectangle is folded in half lengthwise and then widthwise. A hole is punched exactly at the center of the folded packet. How many holes appear after unfolding?",
+    "choices": [
+      "1",
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "correct_answer": "A",
+    "explanation": "The center of the folded packet lands on the center point of the original sheet, so all mirrored positions overlap into 1 hole.",
+    "estimated_seconds": 16,
+    "tags": [
+      "folding",
+      "center"
+    ]
+  },
+  {
+    "id": "spa-044",
+    "category": "spatial",
+    "subcategory": "sequence_completion",
+    "difficulty": "medium",
+    "prompt": "A clock hand points to 12, then 2, then 4, then 6. Where does it point next?",
+    "choices": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "10"
+    ],
+    "correct_answer": "D",
+    "explanation": "The hand moves forward by 2 hours each step: 12, 2, 4, 6, then 8.",
+    "estimated_seconds": 11,
+    "tags": [
+      "sequence",
+      "clock"
+    ]
+  },
+  {
+    "id": "spa-045",
+    "category": "spatial",
+    "subcategory": "pattern_recognition",
+    "difficulty": "medium",
+    "prompt": "A dot alternates filled and hollow while moving clockwise around the corners of a square: filled top-left, hollow top-right, filled bottom-right, hollow bottom-left, ____. Which comes next?",
+    "choices": [
+      "filled top-left",
+      "hollow top-left",
+      "filled top-right",
+      "hollow top-right",
+      "filled center"
+    ],
+    "correct_answer": "A",
+    "explanation": "The position cycles clockwise back to top-left, and the fill alternates back to filled.",
+    "estimated_seconds": 14,
+    "tags": [
+      "pattern",
+      "corners"
+    ]
+  },
+  {
+    "id": "spa-046",
+    "category": "spatial",
+    "subcategory": "rotation",
+    "difficulty": "hard",
+    "prompt": "A pointer starts at 12 o'clock and rotates 225 degrees clockwise. Where does it point?",
+    "choices": [
+      "4:30",
+      "6:00",
+      "7:30",
+      "9:00",
+      "10:30"
+    ],
+    "correct_answer": "C",
+    "explanation": "Each 30 degrees is one hour mark. 225 degrees is 7.5 hour marks clockwise from 12, which lands at 7:30.",
+    "estimated_seconds": 17,
+    "tags": [
+      "rotation",
+      "clock"
+    ]
+  },
+  {
+    "id": "spa-047",
+    "category": "spatial",
+    "subcategory": "folding",
+    "difficulty": "hard",
+    "prompt": "A square sheet is folded in half three times. One hole is punched through the folded packet away from all folds. How many holes appear after unfolding?",
+    "choices": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "16"
+    ],
+    "correct_answer": "D",
+    "explanation": "Three folds create 8 layers, so one punch away from the folds appears 8 times after unfolding.",
+    "estimated_seconds": 18,
+    "tags": [
+      "folding",
+      "layers"
+    ]
+  },
+  {
+    "id": "spa-048",
+    "category": "spatial",
+    "subcategory": "spatial_reasoning",
+    "difficulty": "hard",
+    "prompt": "You walk 5 blocks north, 2 blocks east, 1 block south, 4 blocks west, and 3 blocks south. Where are you relative to the start?",
+    "choices": [
+      "northeast",
+      "northwest",
+      "southeast",
+      "southwest",
+      "back at the start"
+    ],
+    "correct_answer": "B",
+    "explanation": "Net movement is 1 block north and 2 blocks west, which places you northwest of the start.",
+    "estimated_seconds": 18,
+    "tags": [
+      "path",
+      "direction"
+    ]
+  },
+  {
+    "id": "spa-049",
+    "category": "spatial",
+    "subcategory": "rotation",
+    "difficulty": "hard",
+    "prompt": "An arrow starts pointing northeast. It rotates 135 degrees clockwise and then 90 degrees counterclockwise. Which direction does it point now?",
+    "choices": [
+      "north",
+      "east",
+      "south",
+      "west",
+      "southeast"
+    ],
+    "correct_answer": "B",
+    "explanation": "From northeast, a 135-degree clockwise turn lands on south. Turning 90 degrees counterclockwise from south lands on east.",
+    "estimated_seconds": 18,
+    "tags": [
+      "rotation",
+      "compass"
+    ]
+  },
+  {
+    "id": "spa-050",
+    "category": "spatial",
+    "subcategory": "pattern_recognition",
+    "difficulty": "hard",
+    "prompt": "A triangle rotates 90 degrees clockwise each step while its fill alternates white, black, white, black. If step 1 is a white triangle pointing up, step 2 is black pointing right, step 3 is white pointing down, and step 4 is black pointing left, what is step 5?",
+    "choices": [
+      "white pointing up",
+      "black pointing up",
+      "white pointing right",
+      "black pointing right",
+      "white pointing down"
+    ],
+    "correct_answer": "A",
+    "explanation": "The orientation cycles up, right, down, left, then back to up. The fill alternates white, black, white, black, then white.",
+    "estimated_seconds": 19,
+    "tags": [
+      "pattern",
+      "rotation"
+    ]
+  },
+  {
+    "id": "log-011",
+    "category": "logic",
+    "subcategory": "conditional",
+    "difficulty": "easy",
+    "prompt": "If a lamp is on, then it is plugged in. The lamp is on. What must be true?",
+    "choices": [
+      "The lamp is broken",
+      "The lamp is plugged in",
+      "The lamp is new",
+      "The lamp is bright",
+      "The lamp is expensive"
+    ],
+    "correct_answer": "B",
+    "explanation": "The statement says being on requires being plugged in. Since the lamp is on, it must be plugged in.",
+    "estimated_seconds": 12,
+    "tags": [
+      "conditional",
+      "deduction"
+    ]
+  },
+  {
+    "id": "log-012",
+    "category": "logic",
+    "subcategory": "conditional",
+    "difficulty": "easy",
+    "prompt": "If a number is divisible by 4, then it is even. The number 28 is divisible by 4. What must be true?",
+    "choices": [
+      "28 is prime",
+      "28 is odd",
+      "28 is even",
+      "28 is negative",
+      "28 is greater than 100"
+    ],
+    "correct_answer": "C",
+    "explanation": "Divisible by 4 guarantees the number is even. Since 28 is divisible by 4, 28 must be even.",
+    "estimated_seconds": 11,
+    "tags": [
+      "conditional",
+      "numbers"
+    ]
+  },
+  {
+    "id": "log-013",
+    "category": "logic",
+    "subcategory": "conditional",
+    "difficulty": "easy",
+    "prompt": "If Maria studies, then she passes. Maria did not pass. What must be true?",
+    "choices": [
+      "She studied briefly",
+      "She did not study",
+      "She skipped class",
+      "She passed later",
+      "Cannot be determined"
+    ],
+    "correct_answer": "B",
+    "explanation": "The contrapositive of the statement is: if Maria did not pass, then she did not study.",
+    "estimated_seconds": 14,
+    "tags": [
+      "conditional",
+      "contrapositive"
+    ]
+  },
+  {
+    "id": "log-014",
+    "category": "logic",
+    "subcategory": "conditional",
+    "difficulty": "medium",
+    "prompt": "If a file is archived, then it is saved. If it is saved, then it can be restored. The file is archived. What must be true?",
+    "choices": [
+      "It is corrupted",
+      "It can be restored",
+      "It was recently edited",
+      "It is deleted",
+      "It is public"
+    ],
+    "correct_answer": "B",
+    "explanation": "Archived implies saved, and saved implies can be restored. Therefore the archived file can be restored.",
+    "estimated_seconds": 16,
+    "tags": [
+      "conditional",
+      "chain"
+    ]
+  },
+  {
+    "id": "log-015",
+    "category": "logic",
+    "subcategory": "conditional",
+    "difficulty": "medium",
+    "prompt": "If the store is open, then the lights are on. The lights are off. What must be true?",
+    "choices": [
+      "The store is busy",
+      "The store is not open",
+      "People are inside",
+      "The door is locked",
+      "Cannot be determined"
+    ],
+    "correct_answer": "B",
+    "explanation": "Using the contrapositive, if the lights are not on, then the store is not open.",
+    "estimated_seconds": 15,
+    "tags": [
+      "conditional",
+      "contrapositive"
+    ]
+  },
+  {
+    "id": "log-016",
+    "category": "logic",
+    "subcategory": "conditional",
+    "difficulty": "medium",
+    "prompt": "If a plant gets enough sun, then it grows quickly. This plant did not grow quickly. What must be true?",
+    "choices": [
+      "It received too much water",
+      "It did not get enough sun",
+      "It is dead",
+      "It is tall",
+      "Cannot be determined"
+    ],
+    "correct_answer": "B",
+    "explanation": "The contrapositive says that if the plant did not grow quickly, then it did not get enough sun.",
+    "estimated_seconds": 15,
+    "tags": [
+      "conditional",
+      "plants"
+    ]
+  },
+  {
+    "id": "log-017",
+    "category": "logic",
+    "subcategory": "conditional",
+    "difficulty": "hard",
+    "prompt": "If the exam is postponed, an email is sent. If an email is sent, students are notified. If students are notified, the website is updated. The website was not updated. What must be true?",
+    "choices": [
+      "An email was sent",
+      "Students were notified",
+      "The exam was not postponed",
+      "The website was broken",
+      "Cannot be determined"
+    ],
+    "correct_answer": "C",
+    "explanation": "If the exam were postponed, the chain would force the website to be updated. Because the website was not updated, the exam was not postponed.",
+    "estimated_seconds": 21,
+    "tags": [
+      "conditional",
+      "chain",
+      "contrapositive"
+    ]
+  },
+  {
+    "id": "log-018",
+    "category": "logic",
+    "subcategory": "conditional",
+    "difficulty": "hard",
+    "prompt": "If the server is overloaded, response time increases. If response time increases, alerts fire. Alerts did not fire. What must be true?",
+    "choices": [
+      "Response time increased",
+      "The server was not overloaded",
+      "Users were logged out",
+      "The system shut down",
+      "Cannot be determined"
+    ],
+    "correct_answer": "B",
+    "explanation": "If the server had been overloaded, alerts would have fired through the chain of conditions. Since alerts did not fire, the server was not overloaded.",
+    "estimated_seconds": 19,
+    "tags": [
+      "conditional",
+      "chain"
+    ]
+  },
+  {
+    "id": "log-019",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "easy",
+    "prompt": "Only one of two switches can be on at a time. Switch A is on. What must be true?",
+    "choices": [
+      "Switch B is off",
+      "Switch B is broken",
+      "Switch A is off",
+      "Both switches are on",
+      "Cannot be determined"
+    ],
+    "correct_answer": "A",
+    "explanation": "If only one switch can be on and A is on, then B must be off.",
+    "estimated_seconds": 11,
+    "tags": [
+      "deduction",
+      "exclusion"
+    ]
+  },
+  {
+    "id": "log-020",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "easy",
+    "prompt": "A bag contains only red or blue marbles. There is at least one red marble. What must be true?",
+    "choices": [
+      "All marbles are red",
+      "Not all marbles are blue",
+      "Some marbles are green",
+      "Exactly one marble is red",
+      "There are more blue marbles than red marbles"
+    ],
+    "correct_answer": "B",
+    "explanation": "Because at least one marble is red, it cannot be true that all marbles are blue.",
+    "estimated_seconds": 11,
+    "tags": [
+      "deduction",
+      "sets"
+    ]
+  },
+  {
+    "id": "log-021",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "easy",
+    "prompt": "Exactly one of three boxes contains a prize. Box 1 is empty. Box 2 is empty. What must be true?",
+    "choices": [
+      "Box 1 contains the prize",
+      "Box 2 contains the prize",
+      "Box 3 contains the prize",
+      "All boxes are empty",
+      "Cannot be determined"
+    ],
+    "correct_answer": "C",
+    "explanation": "If exactly one box has the prize and Boxes 1 and 2 are empty, the prize must be in Box 3.",
+    "estimated_seconds": 10,
+    "tags": [
+      "deduction",
+      "boxes"
+    ]
+  },
+  {
+    "id": "log-022",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "medium",
+    "prompt": "Tom is taller than Ana. Ana is taller than Ben. What must be true?",
+    "choices": [
+      "Tom is the tallest person in the world",
+      "Ben is taller than Tom",
+      "Tom is taller than Ben",
+      "Ana is taller than Tom",
+      "Cannot be determined"
+    ],
+    "correct_answer": "C",
+    "explanation": "If Tom is taller than Ana and Ana is taller than Ben, then Tom is taller than Ben.",
+    "estimated_seconds": 11,
+    "tags": [
+      "deduction",
+      "comparison"
+    ]
+  },
+  {
+    "id": "log-023",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "medium",
+    "prompt": "Three friends each choose a different drink: tea, coffee, or juice. Mia did not choose tea. Leo chose coffee. Sara did not choose juice. What did Mia choose?",
+    "choices": [
+      "Tea",
+      "Coffee",
+      "Juice",
+      "Water",
+      "Cannot be determined"
+    ],
+    "correct_answer": "C",
+    "explanation": "Leo took coffee, so Mia and Sara have tea and juice left. Sara did not choose juice, so Sara has tea and Mia has juice.",
+    "estimated_seconds": 17,
+    "tags": [
+      "deduction",
+      "assignment"
+    ]
+  },
+  {
+    "id": "log-024",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "medium",
+    "prompt": "Four cards lie face down: A, B, C, and D. Exactly one is gold. A is not gold. C is not gold. D is not gold. What must be true?",
+    "choices": [
+      "A is gold",
+      "B is gold",
+      "C is gold",
+      "D is gold",
+      "Cannot be determined"
+    ],
+    "correct_answer": "B",
+    "explanation": "Because exactly one card is gold and A, C, and D are not gold, B must be gold.",
+    "estimated_seconds": 12,
+    "tags": [
+      "deduction",
+      "elimination"
+    ]
+  },
+  {
+    "id": "log-025",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "hard",
+    "prompt": "A password is either 6 or 8 characters long, and it starts with either A or B. It is not 6 characters long. It does not start with B. What must be true?",
+    "choices": [
+      "It is 6 characters and starts with A",
+      "It is 6 characters and starts with B",
+      "It is 8 characters and starts with A",
+      "It is 8 characters and starts with B",
+      "Cannot be determined"
+    ],
+    "correct_answer": "C",
+    "explanation": "The length cannot be 6, so it must be 8. The first letter cannot be B, so it must start with A.",
+    "estimated_seconds": 18,
+    "tags": [
+      "deduction",
+      "constraints"
+    ]
+  },
+  {
+    "id": "log-026",
+    "category": "logic",
+    "subcategory": "deduction",
+    "difficulty": "hard",
+    "prompt": "A code is either 42, 57, or 84. The code is even and less than 50. Which code must it be?",
+    "choices": [
+      "42",
+      "57",
+      "84",
+      "Impossible",
+      "Cannot be determined"
+    ],
+    "correct_answer": "A",
+    "explanation": "Of the three choices, 42 and 84 are even, but only 42 is also less than 50.",
+    "estimated_seconds": 15,
+    "tags": [
+      "deduction",
+      "filtering"
+    ]
+  },
+  {
+    "id": "log-027",
+    "category": "logic",
+    "subcategory": "ordering",
+    "difficulty": "easy",
+    "prompt": "In a line, Ava stands before Ben, and Ben stands before Cole. Who is in the middle?",
+    "choices": [
+      "Ava",
+      "Ben",
+      "Cole",
+      "Ava or Ben",
+      "Cannot be determined"
+    ],
+    "correct_answer": "B",
+    "explanation": "The order is Ava, Ben, Cole, so Ben is in the middle.",
+    "estimated_seconds": 10,
+    "tags": [
+      "ordering",
+      "line"
+    ]
+  },
+  {
+    "id": "log-028",
+    "category": "logic",
+    "subcategory": "ordering",
+    "difficulty": "easy",
+    "prompt": "Three books are stacked from top to bottom as M, N, O. Which book is on the bottom?",
+    "choices": [
+      "M",
+      "N",
+      "O",
+      "M or O",
+      "Cannot be determined"
+    ],
+    "correct_answer": "C",
+    "explanation": "The stack is given directly as M on top, N in the middle, and O on the bottom.",
+    "estimated_seconds": 9,
+    "tags": [
+      "ordering",
+      "stack"
+    ]
+  },
+  {
+    "id": "log-029",
+    "category": "logic",
+    "subcategory": "ordering",
+    "difficulty": "easy",
+    "prompt": "Monday comes before Tuesday, Tuesday before Wednesday, and Wednesday before Thursday. Which day is third in that order?",
+    "choices": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "correct_answer": "C",
+    "explanation": "The order is Monday, Tuesday, Wednesday, Thursday. The third day is Wednesday.",
+    "estimated_seconds": 10,
+    "tags": [
+      "ordering",
+      "sequence"
+    ]
+  },
+  {
+    "id": "log-030",
+    "category": "logic",
+    "subcategory": "ordering",
+    "difficulty": "easy",
+    "prompt": "Four runners finish a race. Noah finishes before Owen, Owen before Pam, and Pam before Quinn. Who finishes last?",
+    "choices": [
+      "Noah",
+      "Owen",
+      "Pam",
+      "Quinn",
+      "Cannot be determined"
+    ],
+    "correct_answer": "D",
+    "explanation": "The finish order is Noah, Owen, Pam, Quinn, so Quinn is last.",
+    "estimated_seconds": 11,
+    "tags": [
+      "ordering",
+      "race"
+    ]
+  },
+  {
+    "id": "log-031",
+    "category": "logic",
+    "subcategory": "ordering",
+    "difficulty": "medium",
+    "prompt": "Five folders sit in a row. D is left of A. A is left of B. B is left of C. E is right of C. Which folder is in the middle?",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "correct_answer": "B",
+    "explanation": "These clues force the order D, A, B, C, E. The middle folder is B.",
+    "estimated_seconds": 15,
+    "tags": [
+      "ordering",
+      "position"
+    ]
+  },
+  {
+    "id": "log-032",
+    "category": "logic",
+    "subcategory": "ordering",
+    "difficulty": "medium",
+    "prompt": "Finn is taller than Gina. Gina is taller than Hana. Hana is taller than Ivan. Ivan is taller than June. Who is second shortest?",
+    "choices": [
+      "Finn",
+      "Gina",
+      "Hana",
+      "Ivan",
+      "June"
+    ],
+    "correct_answer": "D",
+    "explanation": "From tallest to shortest the order is Finn, Gina, Hana, Ivan, June. The second shortest is Ivan.",
+    "estimated_seconds": 14,
+    "tags": [
+      "ordering",
+      "height"
+    ]
+  },
+  {
+    "id": "log-033",
+    "category": "logic",
+    "subcategory": "ordering",
+    "difficulty": "medium",
+    "prompt": "In a queue, Rosa stands ahead of Sam, Sam ahead of Tia, Uma behind Tia, and Vic behind Uma. Who is third from the front?",
+    "choices": [
+      "Rosa",
+      "Sam",
+      "Tia",
+      "Uma",
+      "Vic"
+    ],
+    "correct_answer": "C",
+    "explanation": "The queue order is Rosa, Sam, Tia, Uma, Vic. The third person is Tia.",
+    "estimated_seconds": 14,
+    "tags": [
+      "ordering",
+      "queue"
+    ]
+  },
+  {
+    "id": "log-034",
+    "category": "logic",
+    "subcategory": "ordering",
+    "difficulty": "hard",
+    "prompt": "Six boxes are stacked so that T is above P, P above Q, Q above R, R above S, and S above U. Which box is fourth from the top?",
+    "choices": [
+      "P",
+      "Q",
+      "R",
+      "S",
+      "U"
+    ],
+    "correct_answer": "C",
+    "explanation": "The stack from top to bottom is T, P, Q, R, S, U. The fourth box from the top is R.",
+    "estimated_seconds": 16,
+    "tags": [
+      "ordering",
+      "stack"
+    ]
+  },
+  {
+    "id": "log-035",
+    "category": "logic",
+    "subcategory": "set_logic",
+    "difficulty": "easy",
+    "prompt": "All squares are polygons. A tile is a square. What must be true?",
+    "choices": [
+      "The tile is a polygon",
+      "The tile is a circle",
+      "The tile is not a shape",
+      "The tile is larger than a polygon",
+      "Cannot be determined"
+    ],
+    "correct_answer": "A",
+    "explanation": "If all squares are polygons and the tile is a square, then the tile must be a polygon.",
+    "estimated_seconds": 11,
+    "tags": [
+      "set-logic",
+      "classification"
+    ]
+  },
+  {
+    "id": "log-036",
+    "category": "logic",
+    "subcategory": "set_logic",
+    "difficulty": "easy",
+    "prompt": "Every robin is a bird. No birds are reptiles. What must be true?",
+    "choices": [
+      "Some robins are reptiles",
+      "No robin is a reptile",
+      "All reptiles are birds",
+      "A robin is a fish",
+      "Cannot be determined"
+    ],
+    "correct_answer": "B",
+    "explanation": "Robins are birds, and no birds are reptiles, so no robin can be a reptile.",
+    "estimated_seconds": 12,
+    "tags": [
+      "set-logic",
+      "classification"
+    ]
+  },
+  {
+    "id": "log-037",
+    "category": "logic",
+    "subcategory": "set_logic",
+    "difficulty": "easy",
+    "prompt": "Some pencils are blue. All blue things are visible. What must be true?",
+    "choices": [
+      "No pencils are visible",
+      "Some pencils are visible",
+      "All pencils are blue",
+      "Some visible things are not blue",
+      "Cannot be determined"
+    ],
+    "correct_answer": "B",
+    "explanation": "The blue pencils are part of the visible group, so some pencils are visible.",
+    "estimated_seconds": 12,
+    "tags": [
+      "set-logic",
+      "venn"
+    ]
+  },
+  {
+    "id": "log-038",
+    "category": "logic",
+    "subcategory": "set_logic",
+    "difficulty": "medium",
+    "prompt": "A club has 12 guitarists, 9 drummers, and 4 members who do both. How many members play at least one of the two instruments?",
+    "choices": [
+      "13",
+      "17",
+      "21",
+      "25",
+      "29"
+    ],
+    "correct_answer": "B",
+    "explanation": "Use inclusion-exclusion: 12 + 9 - 4 = 17 members play at least one instrument.",
+    "estimated_seconds": 17,
+    "tags": [
+      "set-logic",
+      "counting"
+    ]
+  },
+  {
+    "id": "log-039",
+    "category": "logic",
+    "subcategory": "set_logic",
+    "difficulty": "medium",
+    "prompt": "In a class, 20 students take math, 15 take science, and 5 take both. How many take only math?",
+    "choices": [
+      "5",
+      "10",
+      "15",
+      "20",
+      "25"
+    ],
+    "correct_answer": "C",
+    "explanation": "Only math = total math - both = 20 - 5 = 15.",
+    "estimated_seconds": 15,
+    "tags": [
+      "set-logic",
+      "counting"
+    ]
+  },
+  {
+    "id": "log-040",
+    "category": "logic",
+    "subcategory": "set_logic",
+    "difficulty": "medium",
+    "prompt": "Of 30 employees, 18 use Excel, 11 use SQL, and 6 use both. How many use neither Excel nor SQL?",
+    "choices": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correct_answer": "C",
+    "explanation": "Using at least one tool = 18 + 11 - 6 = 23. Therefore 30 - 23 = 7 use neither.",
+    "estimated_seconds": 18,
+    "tags": [
+      "set-logic",
+      "counting"
+    ]
+  },
+  {
+    "id": "log-041",
+    "category": "logic",
+    "subcategory": "set_logic",
+    "difficulty": "medium",
+    "prompt": "In a survey, 26 people like apples, 19 like bananas, and 8 like both. How many like exactly one of the two fruits?",
+    "choices": [
+      "27",
+      "29",
+      "31",
+      "37",
+      "45"
+    ],
+    "correct_answer": "B",
+    "explanation": "Exactly one = apples only + bananas only = (26 - 8) + (19 - 8) = 18 + 11 = 29.",
+    "estimated_seconds": 19,
+    "tags": [
+      "set-logic",
+      "overlap"
+    ]
+  },
+  {
+    "id": "log-042",
+    "category": "logic",
+    "subcategory": "set_logic",
+    "difficulty": "hard",
+    "prompt": "Of 40 members, 24 attend the morning session, 18 attend the evening session, and 10 attend both. How many attend only one of the two sessions?",
+    "choices": [
+      "18",
+      "20",
+      "22",
+      "24",
+      "32"
+    ],
+    "correct_answer": "C",
+    "explanation": "Morning only is 24 - 10 = 14 and evening only is 18 - 10 = 8. Therefore 14 + 8 = 22 attend only one session.",
+    "estimated_seconds": 20,
+    "tags": [
+      "set-logic",
+      "overlap"
+    ]
+  },
+  {
+    "id": "log-043",
+    "category": "logic",
+    "subcategory": "syllogism",
+    "difficulty": "easy",
+    "prompt": "All tulips are flowers. All flowers are plants. What must be true?",
+    "choices": [
+      "All tulips are plants",
+      "All flowers are tulips",
+      "All plants are flowers",
+      "No tulips are plants",
+      "Cannot be determined"
+    ],
+    "correct_answer": "A",
+    "explanation": "If tulips are flowers and flowers are plants, then tulips are plants.",
+    "estimated_seconds": 11,
+    "tags": [
+      "syllogism",
+      "transitive"
+    ]
+  },
+  {
+    "id": "log-044",
+    "category": "logic",
+    "subcategory": "syllogism",
+    "difficulty": "easy",
+    "prompt": "No fish are mammals. Tuna is a fish. What must be true?",
+    "choices": [
+      "Tuna is a mammal",
+      "Tuna is both a fish and a mammal",
+      "Tuna is not a mammal",
+      "No fish swim",
+      "Cannot be determined"
+    ],
+    "correct_answer": "C",
+    "explanation": "Because no fish are mammals and tuna is a fish, tuna cannot be a mammal.",
+    "estimated_seconds": 11,
+    "tags": [
+      "syllogism",
+      "classification"
+    ]
+  },
+  {
+    "id": "log-045",
+    "category": "logic",
+    "subcategory": "syllogism",
+    "difficulty": "easy",
+    "prompt": "Some artists are musicians. All musicians are creative. What must be true?",
+    "choices": [
+      "No artists are creative",
+      "Some artists are creative",
+      "All artists are musicians",
+      "Some creative people are not musicians",
+      "Cannot be determined"
+    ],
+    "correct_answer": "B",
+    "explanation": "The artists who are musicians must also be creative, so some artists are creative.",
+    "estimated_seconds": 13,
+    "tags": [
+      "syllogism",
+      "some-all"
+    ]
+  },
+  {
+    "id": "log-046",
+    "category": "logic",
+    "subcategory": "syllogism",
+    "difficulty": "medium",
+    "prompt": "All laptops are computers. No computers are made of paper. What must be true?",
+    "choices": [
+      "Some laptops are made of paper",
+      "No laptop is made of paper",
+      "All paper objects are computers",
+      "Some computers are laptops",
+      "Cannot be determined"
+    ],
+    "correct_answer": "B",
+    "explanation": "Since all laptops are computers and no computers are made of paper, laptops cannot be made of paper.",
+    "estimated_seconds": 13,
+    "tags": [
+      "syllogism",
+      "classification"
+    ]
+  },
+  {
+    "id": "log-047",
+    "category": "logic",
+    "subcategory": "syllogism",
+    "difficulty": "medium",
+    "prompt": "Some runners are swimmers. All swimmers are disciplined. What must be true?",
+    "choices": [
+      "Some runners are disciplined",
+      "All runners are disciplined",
+      "No swimmers are disciplined",
+      "Some disciplined people are not swimmers",
+      "Cannot be determined"
+    ],
+    "correct_answer": "A",
+    "explanation": "The runners who are swimmers belong to the disciplined group, so some runners are disciplined.",
+    "estimated_seconds": 14,
+    "tags": [
+      "syllogism",
+      "some-all"
+    ]
+  },
+  {
+    "id": "log-048",
+    "category": "logic",
+    "subcategory": "syllogism",
+    "difficulty": "medium",
+    "prompt": "No deserts are wet places. Some parks are deserts. What must be true?",
+    "choices": [
+      "All parks are wet",
+      "Some parks are not wet places",
+      "No parks are deserts",
+      "All deserts are parks",
+      "Cannot be determined"
+    ],
+    "correct_answer": "B",
+    "explanation": "The parks that are deserts cannot be wet places, so some parks are not wet places.",
+    "estimated_seconds": 15,
+    "tags": [
+      "syllogism",
+      "none-some"
+    ]
+  },
+  {
+    "id": "log-049",
+    "category": "logic",
+    "subcategory": "syllogism",
+    "difficulty": "hard",
+    "prompt": "All efficient machines save time. Some printers are efficient machines. No time-saving device is obsolete. What must be true?",
+    "choices": [
+      "All printers are obsolete",
+      "Some printers are not obsolete",
+      "No efficient machines are printers",
+      "All obsolete devices save time",
+      "Cannot be determined"
+    ],
+    "correct_answer": "B",
+    "explanation": "Some printers are efficient machines, so those printers save time. Since no time-saving device is obsolete, those printers are not obsolete.",
+    "estimated_seconds": 19,
+    "tags": [
+      "syllogism",
+      "multi-step"
+    ]
+  },
+  {
+    "id": "log-050",
+    "category": "logic",
+    "subcategory": "syllogism",
+    "difficulty": "hard",
+    "prompt": "No fragile items are shipped loosely. Some glass items are fragile. All glass items are labeled. What must be true?",
+    "choices": [
+      "No labeled items are shipped loosely",
+      "Some labeled items are not shipped loosely",
+      "All labeled items are fragile",
+      "Some glass items are shipped loosely",
+      "Cannot be determined"
+    ],
+    "correct_answer": "B",
+    "explanation": "Some glass items are fragile, so they are not shipped loosely. Because all glass items are labeled, those same items are labeled and not shipped loosely.",
+    "estimated_seconds": 19,
+    "tags": [
+      "syllogism",
+      "multi-step"
+    ]
+  }
+]
